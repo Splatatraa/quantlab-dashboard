@@ -1,6 +1,6 @@
 {
   "version": "V4.0",
-  "generated_utc": "2026-12-29T18:31:42.873228+00:00",
+  "generated_utc": "2026-12-29T21:47:20.409959+00:00",
   "mode": "live",
   "paper_start_date": "2026-01-01",
   "as_of_date": "2026-12-29",
@@ -18,37 +18,37 @@
   "live_clock_check": {
     "valid": false,
     "decision": "ABSTENTION_HORLOGE",
-    "reason": "Derive horloge locale detectee (ecart max=0.91 s > 30 s ou sonde hors ligne) — mode live en abstention securitaire (conforme sur GitHub Actions Ubuntu).",
-    "drift_seconds": 0.91,
+    "reason": "Derive horloge locale detectee (ecart max=0.68 s > 30 s ou sonde hors ligne) — mode live en abstention securitaire (conforme sur GitHub Actions Ubuntu).",
+    "drift_seconds": 0.68,
     "probes": [
       {
         "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
         "ok": true,
-        "utc": "2026-12-29T18:31:41.874360+00:00",
+        "utc": "2026-12-29T21:47:19.381851+00:00",
         "code": 200,
-        "rtt": 0.545,
-        "date": "Tue, 29 Dec 2026 18:31:42 GMT",
+        "rtt": 0.586,
+        "date": "Tue, 29 Dec 2026 21:47:19 GMT",
         "age": "0",
-        "skew": -0.147
+        "skew": -0.675
       },
       {
         "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
         "ok": false,
-        "utc": "2026-12-29T18:31:41.876854+00:00",
+        "utc": "2026-12-29T21:47:19.387243+00:00",
         "code": 200,
-        "rtt": 0.073,
-        "date": "Tue, 29 Dec 2026 18:31:41 GMT",
-        "age": "4",
-        "skew": -0.913
+        "rtt": 0.046,
+        "date": "Tue, 29 Dec 2026 21:47:19 GMT",
+        "age": "3",
+        "skew": -0.41
       }
     ],
-    "utc_checked": "2026-12-29T18:31:42.420156+00:00"
+    "utc_checked": "2026-12-29T21:47:19.968591+00:00"
   },
   "crypto_bear_gate": {
     "active": true,
     "symbol": "BTC-EUR",
-    "btc_close_eur": 44991.99,
-    "btc_sma200_eur": 61264.02,
+    "btc_close_eur": 45186.2,
+    "btc_sma200_eur": 61264.99,
     "status_label": "Crypto: 0.0% (BEAR GATE ACTIVE: BTC < SMA200)"
   },
   "live_class_weights": {
@@ -70,7 +70,7 @@
   "ledger_chain": {
     "ok": true,
     "entries": 98,
-    "appended_this_run": 1,
+    "appended_this_run": 0,
     "head_sha256": "7a6d5a88706a970274eb665f541b9b899f52f28352aadc1dd14e1b94a4bdf774"
   },
   "accounts_by_capital": {
@@ -583,7 +583,7 @@
             "name": "Xtrackers II EUR Overnight (€STR)",
             "asset_class": "CashYield",
             "entry_date": "2026-01-02",
-            "qty": 0.517128,
+            "qty": 0.517129,
             "entry_price": 147.9612,
             "last_close": 148.7135,
             "value": 76.9,
@@ -595,7 +595,7 @@
             "name": "Xtrackers Eurozone Gov Bond EUR",
             "asset_class": "Bonds",
             "entry_date": "2026-11-02",
-            "qty": 0.076916,
+            "qty": 0.076915,
             "entry_price": 220.2632,
             "last_close": 219.45,
             "value": 16.88,
@@ -785,7 +785,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "SELL",
-            "qty": 0.118802,
+            "qty": 0.118801,
             "price": 148.3905,
             "notional": 17.63,
             "fee": 0.0264,
@@ -807,7 +807,7 @@
             "symbol": "XGLE.DE",
             "asset_class": "Bonds",
             "side": "BUY",
-            "qty": 0.063034,
+            "qty": 0.063033,
             "price": 219.28,
             "notional": 13.82,
             "fee": 0.0207,
@@ -840,7 +840,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "SELL",
-            "qty": 0.134263,
+            "qty": 0.134264,
             "price": 148.5331,
             "notional": 19.94,
             "fee": 0.0299,
@@ -862,7 +862,7 @@
             "symbol": "XGLE.DE",
             "asset_class": "Bonds",
             "side": "BUY",
-            "qty": 0.065111,
+            "qty": 0.065112,
             "price": 222.34,
             "notional": 14.48,
             "fee": 0.0217,
@@ -917,7 +917,7 @@
             "symbol": "XGLE.DE",
             "asset_class": "Bonds",
             "side": "SELL",
-            "qty": 0.118711,
+            "qty": 0.118712,
             "price": 220.49,
             "notional": 26.17,
             "fee": 0.0393,
@@ -928,7 +928,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "BUY",
-            "qty": 0.21286,
+            "qty": 0.212861,
             "price": 148.6748,
             "notional": 31.65,
             "fee": 0.0475,
@@ -1691,7 +1691,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "SELL",
-            "qty": 0.543996,
+            "qty": 0.543995,
             "price": 148.308,
             "notional": 80.68,
             "fee": 0.121,
@@ -1801,7 +1801,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "BUY",
-            "qty": 0.424079,
+            "qty": 0.424078,
             "price": 148.4643,
             "notional": 62.96,
             "fee": 0.0944,
@@ -1823,7 +1823,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "SELL",
-            "qty": 1.760743,
+            "qty": 1.760742,
             "price": 148.5331,
             "notional": 261.53,
             "fee": 0.3923,
@@ -1845,7 +1845,7 @@
             "symbol": "XGLE.DE",
             "asset_class": "Bonds",
             "side": "BUY",
-            "qty": 0.915199,
+            "qty": 0.915198,
             "price": 222.34,
             "notional": 203.49,
             "fee": 0.3052,
@@ -1878,7 +1878,7 @@
             "symbol": "XGLE.DE",
             "asset_class": "Bonds",
             "side": "SELL",
-            "qty": 0.23453,
+            "qty": 0.234529,
             "price": 221.27,
             "notional": 51.89,
             "fee": 0.0778,
@@ -1955,7 +1955,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "BUY",
-            "qty": 2.063821,
+            "qty": 2.06382,
             "price": 148.6748,
             "notional": 306.84,
             "fee": 0.4603,
@@ -4653,5 +4653,5 @@
       }
     }
   },
-  "report_markdown": "# QUANTLAB V4.0 — RAPPORT QUOTIDIEN ALL-WEATHER MULTI-ACTIFS EUR (100 € & 1 000 €)\n\n> **SIMULATION FICTIVE — AUCUN ORDRE RÉEL**\n> Paper trading 100 % gratuit sur univers EU-UCITS EUR (zéro frais de change, zéro clé API courtier, zéro levier).\n\n- **Date de clôture Euronext/Xetra :** `2026-12-29` (suivi YTD depuis `2026-01-01`)\n- **Mode d'exécution :** `live` · Profil frais : `Pro 0,15 % / côté` (XEON.DE net `-0,10 %/an` TER)\n- **Contrôle horloge NTP (`horloge.py`) :** `ABSTENTION_HORLOGE` — Derive horloge locale detectee (ecart max=0.91 s > 30 s ou sonde hors ligne) — mode live en abstention securitaire (conforme sur GitHub Actions Ubuntu).\n- **Intégrité ledger SHA-256 :** `98 entrées` (`ok=True`, head=`7a6d5a88706a...`)\n- **Porte Ours Crypto (`BTC-EUR < SMA200`) :** `ACTIVE` (`BTC-EUR = 44991.99 €` vs `SMA200 = 61264.02 €`)\n\n## 1. Répartition Live par Classe d'Actifs (`CARVER_TREND_HRP`)\n\n- **Actions EUR (`CW8/MSE/JPN/AEEM`) :** `2.2 %`\n- **Or Physique EUR (`4GLD.DE`) :** `0.0 %`\n- **Obligations Souveraines (`XGLE/SXRM`) :** `38.3 %`\n- **Matières Premières (`EXXY.DE`) :** `0.1 %`\n- **Trésorerie €STR (`XEON.DE` + espèces) :** `59.5 %`\n- **Crypto: 0.0% (BEAR GATE ACTIVE: BTC < SMA200)**\n\n## 2a. Portefeuilles Virtuels 100 € (YTD 2026 — EU-UCITS EUR)\n\n| Stratégie / Témoin | Départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Sharpe | Max DD | Turnover/an | Frais (€) |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| **CARVER_TREND_HRP** | 100.00 € | **97.10 €** | -2.90 € | -2.90 % | -1.12 | 4.8 % | 9.17× | 2.73 € |\n| **CARVER_HRP_META** | 100.00 € | **99.36 €** | -0.64 € | -0.64 % | -0.43 | 1.8 % | 5.22× | 1.57 € |\n| **PORTFOLIO_60_40_EUR** | 100.00 € | **109.98 €** | +9.98 € | +9.98 % | 1.11 | 4.8 % | 0.47× | 0.15 € |\n| **CW8_BH** | 100.00 € | **118.08 €** | +18.08 € | +18.08 % | 1.33 | 7.6 % | 0.46× | 0.15 € |\n\n## 2b. Portefeuilles Virtuels 1 000 € (YTD 2026 — EU-UCITS EUR)\n\n| Stratégie / Témoin | Départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Sharpe | Max DD | Turnover/an | Frais (€) |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| **CARVER_TREND_HRP** | 1000.00 € | **974.22 €** | -25.78 € | -2.58 % | -0.99 | 4.4 % | 9.45× | 28.21 € |\n| **CARVER_HRP_META** | 1000.00 € | **988.38 €** | -11.62 € | -1.16 % | -0.77 | 2.3 % | 5.52× | 16.56 € |\n| **PORTFOLIO_60_40_EUR** | 1000.00 € | **1099.76 €** | +99.76 € | +9.98 % | 1.11 | 4.8 % | 0.47× | 1.50 € |\n| **CW8_BH** | 1000.00 € | **1180.76 €** | +180.76 € | +18.08 % | 1.33 | 7.6 % | 0.46× | 1.50 € |\n\n## 3. Positions Actuelles (`1 000 €` · `CARVER_TREND_HRP` & `CARVER_HRP_META`)\n\n### `CARVER_TREND_HRP`\n| Actif | Classe | Poids | Qté | Clôture (€) | Valeur (€) | PnL latent (€) |\n|---|---|---:|---:|---:|---:|---:|\n| `AEEM.PA` | Equities | 0.1 % | 0.145782 | 7.19 | 1.05 € | -0.01 € |\n| `CW8.PA` | Equities | 0.9 % | 0.012632 | 719.96 | 9.09 € | +0.06 € |\n| `EXXY.DE` | Commodities | 0.1 % | 0.017101 | 34.51 | 0.59 € | -0.02 € |\n| `JPN.PA` | Equities | 0.5 % | 0.020685 | 225.25 | 4.66 € | +0.08 € |\n| `MSE.PA` | Equities | 0.6 % | 0.087130 | 71.96 | 6.27 € | +0.05 € |\n| `SXRM.DE` | Bonds | 6.7 % | 0.428320 | 151.82 | 65.03 € | -0.29 € |\n| `XEON.DE` | CashYield | 59.5 % | 3.898756 | 148.71 | 579.80 € | +0.23 € |\n| `XGLE.DE` | Bonds | 31.6 % | 1.402265 | 219.45 | 307.73 € | -0.96 € |\n\n### `CARVER_HRP_META`\n| Actif | Classe | Poids | Qté | Clôture (€) | Valeur (€) | PnL latent (€) |\n|---|---|---:|---:|---:|---:|---:|\n| `CW8.PA` | Equities | 0.5 % | 0.007190 | 719.96 | 5.18 € | +0.04 € |\n| `EXXY.DE` | Commodities | 0.0 % | 0.010335 | 34.51 | 0.36 € | -0.01 € |\n| `JPN.PA` | Equities | 0.2 % | 0.011092 | 225.25 | 2.50 € | +0.05 € |\n| `MSE.PA` | Equities | 0.3 % | 0.045298 | 71.96 | 3.26 € | +0.02 € |\n| `SXRM.DE` | Bonds | 3.4 % | 0.221664 | 151.82 | 33.65 € | -0.16 € |\n| `XEON.DE` | CashYield | 78.5 % | 5.214849 | 148.71 | 775.52 € | +3.57 € |\n| `XGLE.DE` | Bonds | 17.0 % | 0.765169 | 219.45 | 167.92 € | -0.73 € |\n\n---\n*Avertissement : QuantLab V4.0 est un moteur de recherche & paper trading éducatif. Aucun ordre réel n'est transmis.*\n"
+  "report_markdown": "# QUANTLAB V4.0 — RAPPORT QUOTIDIEN ALL-WEATHER MULTI-ACTIFS EUR (100 € & 1 000 €)\n\n> **SIMULATION FICTIVE — AUCUN ORDRE RÉEL**\n> Paper trading 100 % gratuit sur univers EU-UCITS EUR (zéro frais de change, zéro clé API courtier, zéro levier).\n\n- **Date de clôture Euronext/Xetra :** `2026-12-29` (suivi YTD depuis `2026-01-01`)\n- **Mode d'exécution :** `live` · Profil frais : `Pro 0,15 % / côté` (XEON.DE net `-0,10 %/an` TER)\n- **Contrôle horloge NTP (`horloge.py`) :** `ABSTENTION_HORLOGE` — Derive horloge locale detectee (ecart max=0.68 s > 30 s ou sonde hors ligne) — mode live en abstention securitaire (conforme sur GitHub Actions Ubuntu).\n- **Intégrité ledger SHA-256 :** `98 entrées` (`ok=True`, head=`7a6d5a88706a...`)\n- **Porte Ours Crypto (`BTC-EUR < SMA200`) :** `ACTIVE` (`BTC-EUR = 45186.20 €` vs `SMA200 = 61264.99 €`)\n\n## 1. Répartition Live par Classe d'Actifs (`CARVER_TREND_HRP`)\n\n- **Actions EUR (`CW8/MSE/JPN/AEEM`) :** `2.2 %`\n- **Or Physique EUR (`4GLD.DE`) :** `0.0 %`\n- **Obligations Souveraines (`XGLE/SXRM`) :** `38.3 %`\n- **Matières Premières (`EXXY.DE`) :** `0.1 %`\n- **Trésorerie €STR (`XEON.DE` + espèces) :** `59.5 %`\n- **Crypto: 0.0% (BEAR GATE ACTIVE: BTC < SMA200)**\n\n## 2a. Portefeuilles Virtuels 100 € (YTD 2026 — EU-UCITS EUR)\n\n| Stratégie / Témoin | Départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Sharpe | Max DD | Turnover/an | Frais (€) |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| **CARVER_TREND_HRP** | 100.00 € | **97.10 €** | -2.90 € | -2.90 % | -1.12 | 4.8 % | 9.17× | 2.73 € |\n| **CARVER_HRP_META** | 100.00 € | **99.36 €** | -0.64 € | -0.64 % | -0.43 | 1.8 % | 5.22× | 1.57 € |\n| **PORTFOLIO_60_40_EUR** | 100.00 € | **109.98 €** | +9.98 € | +9.98 % | 1.11 | 4.8 % | 0.47× | 0.15 € |\n| **CW8_BH** | 100.00 € | **118.08 €** | +18.08 € | +18.08 % | 1.33 | 7.6 % | 0.46× | 0.15 € |\n\n## 2b. Portefeuilles Virtuels 1 000 € (YTD 2026 — EU-UCITS EUR)\n\n| Stratégie / Témoin | Départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Sharpe | Max DD | Turnover/an | Frais (€) |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| **CARVER_TREND_HRP** | 1000.00 € | **974.22 €** | -25.78 € | -2.58 % | -0.99 | 4.4 % | 9.45× | 28.21 € |\n| **CARVER_HRP_META** | 1000.00 € | **988.38 €** | -11.62 € | -1.16 % | -0.77 | 2.3 % | 5.52× | 16.56 € |\n| **PORTFOLIO_60_40_EUR** | 1000.00 € | **1099.76 €** | +99.76 € | +9.98 % | 1.11 | 4.8 % | 0.47× | 1.50 € |\n| **CW8_BH** | 1000.00 € | **1180.76 €** | +180.76 € | +18.08 % | 1.33 | 7.6 % | 0.46× | 1.50 € |\n\n## 3. Positions Actuelles (`1 000 €` · `CARVER_TREND_HRP` & `CARVER_HRP_META`)\n\n### `CARVER_TREND_HRP`\n| Actif | Classe | Poids | Qté | Clôture (€) | Valeur (€) | PnL latent (€) |\n|---|---|---:|---:|---:|---:|---:|\n| `AEEM.PA` | Equities | 0.1 % | 0.145782 | 7.19 | 1.05 € | -0.01 € |\n| `CW8.PA` | Equities | 0.9 % | 0.012632 | 719.96 | 9.09 € | +0.06 € |\n| `EXXY.DE` | Commodities | 0.1 % | 0.017101 | 34.51 | 0.59 € | -0.02 € |\n| `JPN.PA` | Equities | 0.5 % | 0.020685 | 225.25 | 4.66 € | +0.08 € |\n| `MSE.PA` | Equities | 0.6 % | 0.087130 | 71.96 | 6.27 € | +0.05 € |\n| `SXRM.DE` | Bonds | 6.7 % | 0.428320 | 151.82 | 65.03 € | -0.29 € |\n| `XEON.DE` | CashYield | 59.5 % | 3.898756 | 148.71 | 579.80 € | +0.23 € |\n| `XGLE.DE` | Bonds | 31.6 % | 1.402265 | 219.45 | 307.73 € | -0.96 € |\n\n### `CARVER_HRP_META`\n| Actif | Classe | Poids | Qté | Clôture (€) | Valeur (€) | PnL latent (€) |\n|---|---|---:|---:|---:|---:|---:|\n| `CW8.PA` | Equities | 0.5 % | 0.007190 | 719.96 | 5.18 € | +0.04 € |\n| `EXXY.DE` | Commodities | 0.0 % | 0.010335 | 34.51 | 0.36 € | -0.01 € |\n| `JPN.PA` | Equities | 0.2 % | 0.011092 | 225.25 | 2.50 € | +0.05 € |\n| `MSE.PA` | Equities | 0.3 % | 0.045298 | 71.96 | 3.26 € | +0.02 € |\n| `SXRM.DE` | Bonds | 3.4 % | 0.221664 | 151.82 | 33.65 € | -0.16 € |\n| `XEON.DE` | CashYield | 78.5 % | 5.214849 | 148.71 | 775.52 € | +3.57 € |\n| `XGLE.DE` | Bonds | 17.0 % | 0.765169 | 219.45 | 167.92 € | -0.73 € |\n\n---\n*Avertissement : QuantLab V4.0 est un moteur de recherche & paper trading éducatif. Aucun ordre réel n'est transmis.*\n"
 }
