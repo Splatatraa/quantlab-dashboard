@@ -1,0 +1,68 @@
+{
+  "version": "V2.9",
+  "generated_utc": "2026-12-29T09:57:14.725769+00:00",
+  "plan_v29_sha256": "85106506d9f702b1eb7daeeafe8c14e2f845a1b7d51e5de81c72016a5c7bd52d",
+  "common_start": "2010-01-04",
+  "latest_date": "2026-12-29",
+  "aligned_euronext_sessions": 4344,
+  "estr_proxy": "XEON.DE",
+  "estr_annual_ter": 0.001,
+  "files": {
+    "ecb_usd_eur_v29.csv": {
+      "bytes": 263315,
+      "sha256": "06dbfde026416e52cd9ef4512905b56d865e0c3f7addb3c3760a5fafe15f5743"
+    },
+    "eurofxref-hist.zip": {
+      "bytes": 645857,
+      "sha256": "3aa3bb39efadd76fd014ccbd71428436f24eb4c3dc92f6b0eb15613299e65675"
+    },
+    "yf_AEEM_PA.csv": {
+      "bytes": 477654,
+      "sha256": "7f785e486913e72f31da0458b1d6700f0469635296d13081d712c8d149c9eac7"
+    },
+    "yf_CAC_PA.csv": {
+      "bytes": 514727,
+      "sha256": "2f55acc375a808302566a8107a371357b2fcbe03083b9d76cad133299102ec64"
+    },
+    "yf_CW8_PA.csv": {
+      "bytes": 501774,
+      "sha256": "038b2c42ea821fdeb16021fd3e44bf987c1148141b3b1fbe3fa8def6f9a58984"
+    },
+    "yf_ESE_PA.csv": {
+      "bytes": 400396,
+      "sha256": "3e38b21a0bcf4882b215dd0a086556b641f9668d9d10c2b16661ca3a53a2dae9"
+    },
+    "yf_IDX_IRX.csv": {
+      "bytes": 516350,
+      "sha256": "0ce275133a11f87f77bbdb457fe7ee27080875fc5688bc27663374d1378ed15f"
+    },
+    "yf_IDX_TNX.csv": {
+      "bytes": 500935,
+      "sha256": "85b7f05c9ab21796d9736e7e93b1236c0ddeab643ddcb20b25abd08a54eeb51f"
+    },
+    "yf_IDX_VIX.csv": {
+      "bytes": 496282,
+      "sha256": "eca5d8662eb65df40e09f5b8e90c51c82ca9bfb7059be88d0bcd6136bab95a34"
+    },
+    "yf_JPN_PA.csv": {
+      "bytes": 511586,
+      "sha256": "1d69c663e3891a61d6148225473719e5c66c5eae0f7988de16a38e7d395747be"
+    },
+    "yf_MSE_PA.csv": {
+      "bytes": 519342,
+      "sha256": "ac05033d737445fbd49cc604ca6354a0ad067367a7356b93139a52de9ef578a5"
+    },
+    "yf_PUST_PA.csv": {
+      "bytes": 371984,
+      "sha256": "f85f7d28b50cd9cee2bd85e24430dba39e41fe8de177082b102ff24a8c2e946a"
+    },
+    "yf_RS2K_PA.csv": {
+      "bytes": 378952,
+      "sha256": "840a310101a5397c2cf023576ca6a562eab359f3fab61c5e101ddc349fb79b7a"
+    },
+    "yf_XEON_DE.csv": {
+      "bytes": 522316,
+      "sha256": "5dd06fd00dcdf15a6b3ed550be8760f3ad48275cca1cd32a07c8d78a59406efe"
+    }
+  }
+}

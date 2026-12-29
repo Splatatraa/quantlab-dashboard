@@ -1,0 +1,76 @@
+name: QuantLab Web Dashboard - Mise a jour Live Automatique (GitHub Pages)
+
+on:
+  schedule:
+    # 00h25 UTC tous les jours (apres cloture crypto) + 18h10 UTC Lun-Ven (apres cloture Euronext/Xetra)
+    - cron: '25 0 * * *'
+    - cron: '10 18 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quantlab-web-dashboard
+  cancel-in-progress: false
+
+jobs:
+  refresh-live-dashboard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Recuperer le depot dashboard
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: 'requirements.txt'
+
+      - name: Installer les dependances minimales
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Actualiser Bot Crypto 100 EUR (V3.0)
+        run: |
+          python -B -X utf8 engine/QuantLab_Crypto_Swing_V3_0/collecte_crypto_v30.py --force
+          python -B -X utf8 engine/QuantLab_Crypto_Swing_V3_0/paper_crypto_v30.py --mode live
+
+      - name: Actualiser Bot All-Weather Multi-Actifs (V4.0)
+        run: |
+          python -B -X utf8 engine/QuantLab_AllWeather_V4_0/collecte_v40.py --force
+          python -B -X utf8 engine/QuantLab_AllWeather_V4_0/paper_v40.py --mode live
+
+      - name: Actualiser Bot PEA Low-Turnover (V2.9)
+        run: |
+          python -B -X utf8 engine/QuantLab_PEA_LowTurnover_V2_9/collecte_v29.py --force
+          python -B -X utf8 engine/QuantLab_PEA_LowTurnover_V2_9/paper_v29.py --mode live
+
+      - name: Reconstruire data/live_dashboard.json (filtre anti-donnees privees actif)
+        run: |
+          python -B -X utf8 scripts/build_dashboard_data.py --src engine --out data/live_dashboard.json
+
+      - name: Publier la mise a jour sur GitHub Pages
+        run: |
+          git config user.name "quantlab-pages-bot[bot]"
+          git config user.email "quantlab-pages-bot@users.noreply.github.com"
+          git add data/live_dashboard.json \
+                  engine/QuantLab_Crypto_Swing_V3_0/PRIVE/ \
+                  engine/QuantLab_Crypto_Swing_V3_0/paper_crypto_v30_state.json \
+                  engine/QuantLab_AllWeather_V4_0/PRIVE/ \
+                  engine/QuantLab_AllWeather_V4_0/paper_v40_state.json \
+                  engine/QuantLab_PEA_LowTurnover_V2_9/PRIVE/ \
+                  engine/QuantLab_PEA_LowTurnover_V2_9/paper_v29_state.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(live): mise a jour quotidienne paper trading ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "Aucune mise a jour a publier."
+          fi

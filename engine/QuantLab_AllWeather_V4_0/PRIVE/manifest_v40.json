@@ -1,0 +1,177 @@
+{
+  "end_date_exclusive": "2026-12-30",
+  "files": {
+    "4GLD_DE.csv": {
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 4312,
+      "sha256": "2c1c0d7110c4c2327326d6316a5322c1bf67dfb1ab39b3653a08398f95d3ac09",
+      "symbol": "4GLD.DE"
+    },
+    "AEEM_PA.csv": {
+      "first_date": "2010-11-30",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 4111,
+      "sha256": "2df033c0c3e3cbb4c9c39678d3c255066669bbb2ac447de1c59d62c497379de2",
+      "symbol": "AEEM.PA"
+    },
+    "BTC_EUR.csv": {
+      "first_date": "2018-01-01",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 3285,
+      "sha256": "a0cf6a836f9489a2145e4e82e77c7d7937a569678e8074d31d6a796962f739da",
+      "symbol": "BTC-EUR"
+    },
+    "BTC_USD.csv": {
+      "first_date": "2014-09-17",
+      "last_date": "2026-12-29",
+      "panel": "US",
+      "rows": 4487,
+      "sha256": "f296c389d9e3de15577a109d498ecaeceeb06ec709f246b3b93c6408ca8ac1ce",
+      "symbol": "BTC-USD"
+    },
+    "CW8_PA.csv": {
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 4344,
+      "sha256": "6be30afca11deabc5fbd3979b878ea6edbdbe603a27fe3d193fdcce90e487afe",
+      "symbol": "CW8.PA"
+    },
+    "DBC.csv": {
+      "first_date": "2007-01-03",
+      "last_date": "2026-12-29",
+      "panel": "US",
+      "rows": 5029,
+      "sha256": "561a430f4b1128e9405f92d3f129b97a2bb09443b9f425fd496ccf0e656dc087",
+      "symbol": "DBC"
+    },
+    "EEM.csv": {
+      "first_date": "2007-01-03",
+      "last_date": "2026-12-29",
+      "panel": "US",
+      "rows": 5029,
+      "sha256": "8f3e51dd682a93760613b9f06ffab59cc9da6b4fe3309255ce97013474073c94",
+      "symbol": "EEM"
+    },
+    "EFA.csv": {
+      "first_date": "2007-01-03",
+      "last_date": "2026-12-29",
+      "panel": "US",
+      "rows": 5029,
+      "sha256": "98b84581cb9ace9b39e21649759df494a8739eea0b9364217e43b45bb072efa1",
+      "symbol": "EFA"
+    },
+    "ETH_EUR.csv": {
+      "first_date": "2018-01-01",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 3285,
+      "sha256": "965286d86e85fc7e2af76506644ed3d5cd3d4c7c6aad526827dab1e10391cf3d",
+      "symbol": "ETH-EUR"
+    },
+    "EXXY_DE.csv": {
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 4315,
+      "sha256": "c4acdfa8d3754cf6e55ba49157b0dfdea56987a2b3cb938245bbb7125a6dd6a0",
+      "symbol": "EXXY.DE"
+    },
+    "GLD.csv": {
+      "first_date": "2007-01-03",
+      "last_date": "2026-12-29",
+      "panel": "US",
+      "rows": 5029,
+      "sha256": "d62e756d14ede0394f18931abc4ad01779b87879ab499c4cba4d77a50e0ee65b",
+      "symbol": "GLD"
+    },
+    "IEF.csv": {
+      "first_date": "2007-01-03",
+      "last_date": "2026-12-29",
+      "panel": "US",
+      "rows": 5029,
+      "sha256": "d6430f9d8eb5d532362982faa6f2909d267e858e291832173d250d56f2ab5c18",
+      "symbol": "IEF"
+    },
+    "JPN_PA.csv": {
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 4345,
+      "sha256": "2a0893ec1aa4cddce8c7b2f42c43d6c839be7dbe2ed06a61f1cbac7923ebe82e",
+      "symbol": "JPN.PA"
+    },
+    "MSE_PA.csv": {
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 4347,
+      "sha256": "740a867412ce35e2a5ca61f4d9edfd272ed04692d06317e44e40798e2b072ecd",
+      "symbol": "MSE.PA"
+    },
+    "SHV.csv": {
+      "first_date": "2007-01-11",
+      "last_date": "2026-12-29",
+      "panel": "US",
+      "rows": 5023,
+      "sha256": "200299facc50d2f645709e79d2236875d00a4b9f96a840756e1784597fc9e0d3",
+      "symbol": "SHV"
+    },
+    "SPY.csv": {
+      "first_date": "2007-01-03",
+      "last_date": "2026-12-29",
+      "panel": "US",
+      "rows": 5029,
+      "sha256": "b55064365b5c5df3ce411bee062e82e8c9559ab20241cef64b5288a4b4296a74",
+      "symbol": "SPY"
+    },
+    "SXRM_DE.csv": {
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 4301,
+      "sha256": "b180a6eebc840b4a3c52162ffa4bf99eea4a3e705dd0e34cc985ba44ae198675",
+      "symbol": "SXRM.DE"
+    },
+    "TLT.csv": {
+      "first_date": "2007-01-03",
+      "last_date": "2026-12-29",
+      "panel": "US",
+      "rows": 5029,
+      "sha256": "1a290f492c9290d3ae8edba3083fbb378e8d46655196ebb6c98e3e794878b797",
+      "symbol": "TLT"
+    },
+    "VIX.csv": {
+      "first_date": "2007-01-03",
+      "last_date": "2026-12-29",
+      "panel": "MACRO",
+      "rows": 5032,
+      "sha256": "9378abdc79b10bdc644e630037ec7fd7b38e5899468925e5c7dc9f8a58df8eae",
+      "symbol": "^VIX"
+    },
+    "XEON_DE.csv": {
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 4316,
+      "sha256": "c172d6609ed942235445a614c5804d8d986336b62bf9aaa64acdfc637215baaa",
+      "symbol": "XEON.DE"
+    },
+    "XGLE_DE.csv": {
+      "first_date": "2010-01-04",
+      "last_date": "2026-12-29",
+      "panel": "EU",
+      "rows": 4314,
+      "sha256": "8938ab63c46bc6e1a6ff1a7f5eacbd1f1d252781973e79526d947f836902a44c",
+      "symbol": "XGLE.DE"
+    }
+  },
+  "generated_utc": "2026-12-29T18:31:38.192386+00:00",
+  "min_eligible_days": 200,
+  "version": "V4.0",
+  "vix_eu_lag_rule": "strictly_prior_date_t_minus_1"
+}

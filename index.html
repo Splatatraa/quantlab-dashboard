@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b101b">
+  <title>QuantLab Live · Suivi Paper Trading Cloud</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <div class="logo" aria-hidden="true">Q</div>
+      <div>
+        <div class="brand-title">QuantLab Cloud</div>
+        <div class="brand-sub" id="lastUpdate">Chargement des données live…</div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span class="pill pill-warn">SIMULATION · 0 € RÉEL</span>
+      <button id="themeToggle" class="btn-icon" type="button" aria-label="Changer de thème">☀️</button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Navigation QuantLab">
+    <button class="tab active" data-tab="overview" role="tab" aria-selected="true">Vue Globale</button>
+    <button class="tab" data-tab="crypto" role="tab" aria-selected="false">Crypto 100 €</button>
+    <button class="tab" data-tab="allweather" role="tab" aria-selected="false">All-Weather V4</button>
+    <button class="tab" data-tab="pea" role="tab" aria-selected="false">PEA Tactique</button>
+    <button class="tab" data-tab="trades" role="tab" aria-selected="false">Journal Trades</button>
+  </nav>
+
+  <main id="app" class="container">
+    <div class="loading">Chargement du tableau de bord…</div>
+  </main>
+
+  <footer class="footer">
+    <div>QuantLab Paper Trading · Mis à jour automatiquement dans le cloud (GitHub Actions) · Aucune recommandation financière, aucun ordre réel.</div>
+  </footer>
+
+  <script defer src="app.js"></script>
+</body>
+</html>
