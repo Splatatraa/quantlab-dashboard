@@ -1,70 +1,70 @@
 {
   "version": "V3.0",
-  "generated_utc": "2026-12-30T06:50:29.734182+00:00",
+  "generated_utc": "2026-12-30T23:31:21.618231+00:00",
   "start_date": "2018-01-01",
   "end_date_exclusive": "2026-12-31",
   "min_eligible_days": 100,
   "files": {
     "BTC-EUR.csv": {
       "symbol": "BTC-EUR",
-      "sha256": "0a5d28b23bdad2ce041d3a8d4c25450a474b81e4231124608376f2c09f0ae0a8",
-      "rows": 3285,
+      "sha256": "a380ee0ced0fb6906d5940d79fe3ed667e5406b23ee9fc3a01b8d0bdd555f47c",
+      "rows": 3286,
       "first_date": "2018-01-01",
       "last_date": "2026-12-30",
       "eligible_date_100d": "2018-04-10"
     },
     "ETH-EUR.csv": {
       "symbol": "ETH-EUR",
-      "sha256": "555c1872fc8cff892372361a778df666ae8134305c94b5bdf59cef7f7f0e150f",
-      "rows": 3285,
+      "sha256": "4aac29fb985358d2c170488e6edcb47855dc62f299758f15ecb35490231bc184",
+      "rows": 3286,
       "first_date": "2018-01-01",
       "last_date": "2026-12-30",
       "eligible_date_100d": "2018-04-10"
     },
     "BNB-EUR.csv": {
       "symbol": "BNB-EUR",
-      "sha256": "c19d3a6b25fe82341ab0ab0433723780da1ca4f8e7a4164c78330e49a44a4e09",
-      "rows": 3285,
+      "sha256": "5f8bc0b0a5c9157bc61adf156104911066d8a4f738bdd3d433c6e63e0dd3432b",
+      "rows": 3286,
       "first_date": "2018-01-01",
       "last_date": "2026-12-30",
       "eligible_date_100d": "2018-04-10"
     },
     "XRP-EUR.csv": {
       "symbol": "XRP-EUR",
-      "sha256": "72cdb15a6d4c93d419a267d688314abeeac63d5b321943912caa360c2f172db5",
-      "rows": 3285,
+      "sha256": "282a2f7a9f73e38f91fea7103f8db07403251710e35671cde9d07b83a97f4b0e",
+      "rows": 3286,
       "first_date": "2018-01-01",
       "last_date": "2026-12-30",
       "eligible_date_100d": "2018-04-10"
     },
     "ADA-EUR.csv": {
       "symbol": "ADA-EUR",
-      "sha256": "c439f4c544348db7156b3e5a4da81443084a6a59bc75fe9e28bc64698390251d",
-      "rows": 3285,
+      "sha256": "feefa200e2559d9955279336f1c8fed0ece003fcf6ef2a2c72df2c7890926e58",
+      "rows": 3286,
       "first_date": "2018-01-01",
       "last_date": "2026-12-30",
       "eligible_date_100d": "2018-04-10"
     },
     "LINK-EUR.csv": {
       "symbol": "LINK-EUR",
-      "sha256": "af8e77d6b270e8faa3baa78332e0963f8245ba033cb12d35fc617fa75c3ba603",
-      "rows": 3285,
+      "sha256": "0ae14b859d42db4a770dd89231c6a6750006984632d90d2cc86b68ec26e19670",
+      "rows": 3286,
       "first_date": "2018-01-01",
       "last_date": "2026-12-30",
       "eligible_date_100d": "2018-04-10"
     },
     "LTC-EUR.csv": {
       "symbol": "LTC-EUR",
-      "sha256": "67bfc75f8b4aabfa6f92f6c61f8d7d643dba49da6a3e0a4310608836f7477e38",
-      "rows": 3285,
+      "sha256": "072bbb62eddb322b72d772d216fc119e015d1c254955b9e3e7c97e75f690a900",
+      "rows": 3286,
       "first_date": "2018-01-01",
       "last_date": "2026-12-30",
       "eligible_date_100d": "2018-04-10"
     },
     "SOL-EUR.csv": {
       "symbol": "SOL-EUR",
-      "sha256": "1bec294f9bb75059ed84e7c24ec06aca8921921d6702af3b38b69b3247eceac8",
-      "rows": 2455,
+      "sha256": "a8c6e222205fda130fca3973ff6762cd4c7cb26027bdcc0c09848f01886c615e",
+      "rows": 2456,
       "first_date": "2020-04-10",
       "last_date": "2026-12-30",
       "eligible_date_100d": "2020-07-18"
