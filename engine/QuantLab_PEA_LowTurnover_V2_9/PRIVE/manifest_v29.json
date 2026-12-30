@@ -1,10 +1,10 @@
 {
   "version": "V2.9",
-  "generated_utc": "2026-12-29T21:47:26.311763+00:00",
+  "generated_utc": "2026-12-30T06:50:51.206759+00:00",
   "plan_v29_sha256": "85106506d9f702b1eb7daeeafe8c14e2f845a1b7d51e5de81c72016a5c7bd52d",
   "common_start": "2010-01-04",
-  "latest_date": "2026-12-29",
-  "aligned_euronext_sessions": 4344,
+  "latest_date": "2026-12-28",
+  "aligned_euronext_sessions": 4343,
   "estr_proxy": "XEON.DE",
   "estr_annual_ter": 0.001,
   "files": {
@@ -17,52 +17,52 @@
       "sha256": "ee0ce280658ac50803f1d27239b7e0d54bd5452a5da13a29adce80a74164927a"
     },
     "yf_AEEM_PA.csv": {
-      "bytes": 477655,
-      "sha256": "5226ee56832546310e6fe8a6ca2eb7f1979dc21ad7885f58064738ff99e5da18"
+      "bytes": 477536,
+      "sha256": "83488415871fbfecb35f9ebde856267ad9b7be6e266ceac2ba86541b85717561"
     },
     "yf_CAC_PA.csv": {
-      "bytes": 514726,
-      "sha256": "7312f6495156cefae5406fa0b4759d5a8c00f546b501e392c97cc7a19c68cf44"
+      "bytes": 514591,
+      "sha256": "81782006697e0b51b1fdd9510ed63e269687505e1c2112e51ca6242bb51554d4"
     },
     "yf_CW8_PA.csv": {
-      "bytes": 501774,
-      "sha256": "9822a038330f3d45d07e8e6810ebf995482d25559cb34561ac9b7342c66a7bed"
+      "bytes": 501672,
+      "sha256": "20838627cd16f69c585114166bc3c4c7afd110b0066ab9e6e2c167ccd03ae8d7"
     },
     "yf_ESE_PA.csv": {
-      "bytes": 400396,
-      "sha256": "4a226660615763cf95c2e6d9750d79f197372b67c8f860f789258acef730d034"
+      "bytes": 400281,
+      "sha256": "44d23062822fb21bdbea3900bf257f137f247931a37d882d07468a31b2f89eee"
     },
     "yf_IDX_IRX.csv": {
       "bytes": 516463,
-      "sha256": "bab73519db504b1c363c24cb387ec3acaadceb5e439f431417350b464bc8862a"
+      "sha256": "056cabe9465223612c4106217adc6e53070b21a968179540ebda8004f28ab62d"
     },
     "yf_IDX_TNX.csv": {
       "bytes": 501048,
-      "sha256": "9624f1510f4d5f82a837e271a2483b2f61337ff181c98e0d87221e8301a8a5c5"
+      "sha256": "bf082fe2899ada63c12eecafec16bcaaab789a070d44bd1a7aeeab28a4cb05eb"
     },
     "yf_IDX_VIX.csv": {
       "bytes": 496295,
       "sha256": "844ad558c54e9c40bd2130ce9e01b95447ac9a4a4eb618376e2cae86771ce7fe"
     },
     "yf_JPN_PA.csv": {
-      "bytes": 511560,
-      "sha256": "6c7512cd1da5d771f235c438923f5a2c00f8d52322b9a090c601889511e98fb5"
+      "bytes": 511507,
+      "sha256": "63141900a51f760543511083525d96fc3ed12ff61686319e2c5e8ef7dd0f0d0b"
     },
     "yf_MSE_PA.csv": {
-      "bytes": 519344,
-      "sha256": "875644632ad523e86d08116d0087881ecf6be3921c27ed1d2a773ca326719e56"
+      "bytes": 519227,
+      "sha256": "0901dcc27ba339b2a77c0b4c551b52379e08b3b3ffb6f54c82ebb9f302e2aef2"
     },
     "yf_PUST_PA.csv": {
-      "bytes": 371983,
-      "sha256": "d6be1570ba89a61eaad410d65c9d98e701a9da878fe1a762af04f9e7daaa26d0"
+      "bytes": 371863,
+      "sha256": "f63a1d8003e1e94b26aac577caf98486f09ab2bcf13bb89bd29af0edb0aeba49"
     },
     "yf_RS2K_PA.csv": {
-      "bytes": 378967,
-      "sha256": "04182fd6be1f44753dba7f399f3268b5afa6b858febeddf3193a41d022343988"
+      "bytes": 378850,
+      "sha256": "a19028b53e38f46ce073cdb23436db4c8dcfb3563d24d6bf5c0f28f1a762bd41"
     },
     "yf_XEON_DE.csv": {
-      "bytes": 522315,
-      "sha256": "7f14611d4c31436364a82c17ef76a43cbd9ca6062d197cb98fca6c0c66b4cde7"
+      "bytes": 522195,
+      "sha256": "8b351d49fd7ff8d5a09ca05f57fe02b7a389d94b2abdd5fcbf7edfdf3333807e"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": "V2.9",
   "mode": "live",
-  "generated_utc": "2026-12-29T21:47:28.648937+00:00",
+  "generated_utc": "2026-12-30T06:50:53.364446+00:00",
   "primary_strategy": "CW8_VOL_OVERLAY",
   "tracked_strategies": [
     "CW8_VOL_OVERLAY",
@@ -11,57 +11,57 @@
   "live_clock_check": {
     "valid": false,
     "decision": "ABSTENTION_HORLOGE",
-    "reason": "Derive horloge locale detectee (ecart max=0.42 s > 30 s ou sonde BCE/Fed hors ligne) — ordre live bloque par securite.",
-    "drift_seconds": 0.42,
+    "reason": "Derive horloge locale detectee (ecart max=0.88 s > 30 s ou sonde BCE/Fed hors ligne) — ordre live bloque par securite.",
+    "drift_seconds": 0.88,
     "probes": [
       {
         "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
         "ok": true,
-        "utc": "2026-12-29T21:47:28.189807+00:00",
+        "utc": "2026-12-30T06:50:52.860946+00:00",
         "code": 200,
-        "rtt": 0.457,
-        "date": "Tue, 29 Dec 2026 21:47:28 GMT",
+        "rtt": 0.485,
+        "date": "Wed, 30 Dec 2026 06:50:53 GMT",
         "age": "0",
-        "skew": -0.418
+        "skew": -0.103
       },
       {
         "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
         "ok": false,
-        "utc": "2026-12-29T21:47:28.190683+00:00",
+        "utc": "2026-12-30T06:50:52.863724+00:00",
         "code": 200,
-        "rtt": 0.049,
-        "date": "Tue, 29 Dec 2026 21:47:28 GMT",
+        "rtt": 0.039,
+        "date": "Wed, 30 Dec 2026 06:50:52 GMT",
         "age": "2",
-        "skew": -0.215
+        "skew": -0.883
       }
     ],
-    "utc_checked": "2026-12-29T21:47:28.647682+00:00"
+    "utc_checked": "2026-12-30T06:50:53.346605+00:00"
   },
   "latest_signals": {
-    "as_of_euronext_date": "2026-12-29",
+    "as_of_euronext_date": "2026-12-28",
     "is_month_end_rebalance_day": false,
     "next_rebalance_date": "2026-12-31",
-    "next_euronext_exec_date": "2026-12-30",
-    "next_settlement_t2_date": "2027-01-04",
-    "cw8_close_eur": 719.96,
-    "cw8_sma200_eur": 677.43,
-    "cw8_vol20": 0.1755,
-    "cw8_vol60": 0.1891,
-    "cw8_vol_blend": 0.1823,
-    "xeon_net_ter_close_eur": 148.71,
-    "vix_lag1": 15.43,
-    "yc_slope_lag1": 0.726,
-    "ml_p_stress": 0.6346,
-    "ml_raw_cw8_weight": 0.5385,
-    "vol_overlay_raw_cw8_weight": 0.9872,
+    "next_euronext_exec_date": "2026-12-29",
+    "next_settlement_t2_date": "2026-12-31",
+    "cw8_close_eur": 719.02,
+    "cw8_sma200_eur": 676.89,
+    "cw8_vol20": 0.1782,
+    "cw8_vol60": 0.19,
+    "cw8_vol_blend": 0.1841,
+    "xeon_net_ter_close_eur": 148.67,
+    "vix_lag1": 14.82,
+    "yc_slope_lag1": 0.698,
+    "ml_p_stress": 0.6347,
+    "ml_raw_cw8_weight": 0.5383,
+    "vol_overlay_raw_cw8_weight": 0.9776,
     "targets": {
       "CW8_VOL_OVERLAY": {
-        "CW8.PA": 0.9872,
-        "XEON.DE": 0.0128
+        "CW8.PA": 0.9776,
+        "XEON.DE": 0.0224
       },
       "ML_REGIME_WF": {
-        "CW8.PA": 0.5385,
-        "XEON.DE": 0.4615
+        "CW8.PA": 0.5383,
+        "XEON.DE": 0.4617
       }
     }
   },
@@ -72,11 +72,11 @@
       "cash_mode": "cash_estr",
       "deadband": 0.15,
       "initial_capital_eur": 1000.0,
-      "final_equity_eur": 1111.3,
-      "net_return_2026": 0.1113,
+      "final_equity_eur": 1110.09,
+      "net_return_2026": 0.11009,
       "cash_available_eur": 242.4,
       "pending_t2_eur": 0,
-      "positions_value_eur": 868.9,
+      "positions_value_eur": 867.69,
       "total_fees_eur": 0.38,
       "total_dividends_eur": 0.0,
       "positions": [
@@ -84,8 +84,8 @@
           "symbol": "CW8.PA",
           "name": "Amundi MSCI World UCITS ETF PEA",
           "qty": 1,
-          "last_close_eur": 720.23,
-          "value_eur": 720.23
+          "last_close_eur": 719.02,
+          "value_eur": 719.02
         },
         {
           "symbol": "XEON.DE",
@@ -131,8 +131,8 @@
       "order_plan": {
         "order_status": "HORS_FIN_DE_MOIS",
         "deadband_triggered": false,
-        "current_cw8_weight": 0.6481,
-        "target_cw8_weight": 0.9872,
+        "current_cw8_weight": 0.6477,
+        "target_cw8_weight": 0.9776,
         "suggested_orders_next_open": [],
         "suggested_orders_t2": []
       },
@@ -189,7 +189,7 @@
           "2026-12-09",
           "2026-12-16",
           "2026-12-24",
-          "2026-12-29"
+          "2026-12-28"
         ],
         "nav": [
           997.62,
@@ -243,7 +243,7 @@
           1087.79,
           1064.94,
           1108.28,
-          1111.3
+          1110.09
         ]
       }
     },
@@ -253,11 +253,11 @@
       "cash_mode": "cash_estr",
       "deadband": 0.15,
       "initial_capital_eur": 10000.0,
-      "final_equity_eur": 11666.42,
-      "net_return_2026": 0.166642,
+      "final_equity_eur": 11648.27,
+      "net_return_2026": 0.164827,
       "cash_available_eur": 862.97,
       "pending_t2_eur": 0,
-      "positions_value_eur": 10803.45,
+      "positions_value_eur": 10785.3,
       "total_fees_eur": 4.57,
       "total_dividends_eur": 0.0,
       "positions": [
@@ -265,8 +265,8 @@
           "symbol": "CW8.PA",
           "name": "Amundi MSCI World UCITS ETF PEA",
           "qty": 15,
-          "last_close_eur": 720.23,
-          "value_eur": 10803.45
+          "last_close_eur": 719.02,
+          "value_eur": 10785.3
         }
       ],
       "events_count": 1,
@@ -290,8 +290,8 @@
       "order_plan": {
         "order_status": "HORS_FIN_DE_MOIS",
         "deadband_triggered": false,
-        "current_cw8_weight": 0.926,
-        "target_cw8_weight": 0.9872,
+        "current_cw8_weight": 0.9259,
+        "target_cw8_weight": 0.9776,
         "suggested_orders_next_open": [],
         "suggested_orders_t2": []
       },
@@ -348,7 +348,7 @@
           "2026-12-09",
           "2026-12-16",
           "2026-12-24",
-          "2026-12-29"
+          "2026-12-28"
         ],
         "nav": [
           9964.27,
@@ -402,7 +402,7 @@
           11316.77,
           10972.82,
           11621.12,
-          11666.42
+          11648.27
         ]
       }
     },
@@ -412,11 +412,11 @@
       "cash_mode": "cash_estr",
       "deadband": 0.2,
       "initial_capital_eur": 1000.0,
-      "final_equity_eur": 1112.86,
-      "net_return_2026": 0.11286,
+      "final_equity_eur": 1111.66,
+      "net_return_2026": 0.11166,
       "cash_available_eur": 95.29,
       "pending_t2_eur": 0,
-      "positions_value_eur": 1017.57,
+      "positions_value_eur": 1016.37,
       "total_fees_eur": 0.45,
       "total_dividends_eur": 0.0,
       "positions": [
@@ -424,15 +424,15 @@
           "symbol": "CW8.PA",
           "name": "Amundi MSCI World UCITS ETF PEA",
           "qty": 1,
-          "last_close_eur": 720.23,
-          "value_eur": 720.23
+          "last_close_eur": 719.02,
+          "value_eur": 719.02
         },
         {
           "symbol": "XEON.DE",
           "name": "Xtrackers II EUR Overnight Rate Swap (Proxy historique CSH2.PA -0,10 % TER)",
           "qty": 2,
           "last_close_eur": 148.67,
-          "value_eur": 297.34
+          "value_eur": 297.35
         }
       ],
       "events_count": 3,
@@ -486,8 +486,8 @@
       "order_plan": {
         "order_status": "HORS_FIN_DE_MOIS",
         "deadband_triggered": false,
-        "current_cw8_weight": 0.6472,
-        "target_cw8_weight": 0.5387,
+        "current_cw8_weight": 0.6468,
+        "target_cw8_weight": 0.5383,
         "suggested_orders_next_open": [],
         "suggested_orders_t2": []
       },
@@ -544,7 +544,7 @@
           "2026-12-09",
           "2026-12-16",
           "2026-12-24",
-          "2026-12-29"
+          "2026-12-28"
         ],
         "nav": [
           997.62,
@@ -598,7 +598,7 @@
           1089.15,
           1066.39,
           1109.83,
-          1112.86
+          1111.66
         ]
       }
     },
@@ -608,11 +608,11 @@
       "cash_mode": "cash_estr",
       "deadband": 0.2,
       "initial_capital_eur": 10000.0,
-      "final_equity_eur": 11411.65,
-      "net_return_2026": 0.141165,
+      "final_equity_eur": 11403.25,
+      "net_return_2026": 0.140325,
       "cash_available_eur": 274.48,
       "pending_t2_eur": 0,
-      "positions_value_eur": 11137.17,
+      "positions_value_eur": 11128.77,
       "total_fees_eur": 34.27,
       "total_dividends_eur": 0.0,
       "positions": [
@@ -620,15 +620,15 @@
           "symbol": "CW8.PA",
           "name": "Amundi MSCI World UCITS ETF PEA",
           "qty": 7,
-          "last_close_eur": 720.23,
-          "value_eur": 5041.61
+          "last_close_eur": 719.02,
+          "value_eur": 5033.14
         },
         {
           "symbol": "XEON.DE",
           "name": "Xtrackers II EUR Overnight Rate Swap (Proxy historique CSH2.PA -0,10 % TER)",
           "qty": 41,
           "last_close_eur": 148.67,
-          "value_eur": 6095.56
+          "value_eur": 6095.63
         }
       ],
       "events_count": 6,
@@ -728,8 +728,8 @@
       "order_plan": {
         "order_status": "HORS_FIN_DE_MOIS",
         "deadband_triggered": false,
-        "current_cw8_weight": 0.4418,
-        "target_cw8_weight": 0.5387,
+        "current_cw8_weight": 0.4414,
+        "target_cw8_weight": 0.5383,
         "suggested_orders_next_open": [],
         "suggested_orders_t2": []
       },
@@ -786,7 +786,7 @@
           "2026-12-09",
           "2026-12-16",
           "2026-12-24",
-          "2026-12-29"
+          "2026-12-28"
         ],
         "nav": [
           9966.31,
@@ -840,7 +840,7 @@
           11240.19,
           11083.06,
           11390.28,
-          11411.65
+          11403.25
         ]
       }
     }
@@ -848,8 +848,8 @@
   "ledger_chain": {
     "path": "PRIVE/paper_v29_ledger.jsonl",
     "ok": true,
-    "entries": 15,
-    "head_sha256": "a77702e19054c6f94bfa605b2bd08a9f9fb0fb5b48b3b8a0738d8c8433842d0c"
+    "entries": 16,
+    "head_sha256": "3a9802777f3ccb3e264d1bec1016b42a9f8ef66119045fa9baa9c574e044d64f"
   },
-  "ticket_markdown": "# TICKET COPILOTE PEA BOURSOBANK — QUANTLAB V2.9 (LOW-TURNOVER CLOUD)\n\n> **SIMULATION FICTIVE — AUCUN ORDRE ENVOYÉ**\n> QuantLab V2.9 ne se connecte jamais à BoursoBank, ne détient aucune clé courtier\n> et n'envoie aucun ordre réel. Document purement informatif à vérifier manuellement.\n\n- **Date de clôture Euronext analysée :** `2026-12-29`\n- **Prochaine ouverture Euronext :** `2026-12-30` (règlement T+2 : `2027-01-04`)\n- **Jour de rééquilibrage fin de mois :** `NON` (prochain : `2026-12-31`)\n- **Contrôle horloge NTP (`horloge.py`) :** `ABSTENTION_HORLOGE` — Derive horloge locale detectee (ecart max=0.42 s > 30 s ou sonde BCE/Fed hors ligne) — ordre live bloque par securite.\n- **Mode de trésorerie défensive :** `cash_estr` (proxy historique `XEON.DE` = `CSH2.PA` PEA moins 0,10 %/an TER)\n\n## 1. État du marché & signaux causaux V2.9\n- `CW8.PA` clôture : **719.96 €** (SMA200 : `677.43` €, vol blend 20j/60j : `18.23 %`)\n- `XEON.DE` net TER (proxy `CSH2.PA`) : **148.71 €**\n- Macro US causale (`t−1`) : `VIX = 15.43` · Pente `TNX−IRX = +0.726`\n- **`CW8_VOL_OVERLAY` (cible 18 % vol, bande morte 15 %) :** cible CW8 = `98.7 %`\n- **`ML_REGIME_WF` (logistique L2=25 purgée 21j, bande morte 20 %) :** `p_stress = 63.5 %` ⇒ cible CW8 = `53.8 %`\n\n## 2. Double suivi virtuel 2026 (10 000 € fictifs, BoursoMarkets)\n- **CW8_VOL_OVERLAY (10 k€) :** `11666.42 €` (`+16.66 %`) · Frais : `4.57 €` · Statut : `HORS_FIN_DE_MOIS`\n- **ML_REGIME_WF (10 k€) :** `11411.65 €` (`+14.12 %`) · Frais : `34.27 €` · Statut : `HORS_FIN_DE_MOIS`\n\n## 3. Ordres manuels suggérés (compte 10 000 € `CW8_VOL_OVERLAY`)\n- **ABSTENTION_HORLOGE** : Aucun ordre live suggéré tant que la dérive d'horloge dépasse 30 s.\n\n---\n*Gouvernance : `AUTO_PROMOTE_LIVE = False` · Verdict statistique global : NO-GO argent réel tant que la validation prospective post-2026-12-29 n'est pas confirmée.*\n"
+  "ticket_markdown": "# TICKET COPILOTE PEA BOURSOBANK — QUANTLAB V2.9 (LOW-TURNOVER CLOUD)\n\n> **SIMULATION FICTIVE — AUCUN ORDRE ENVOYÉ**\n> QuantLab V2.9 ne se connecte jamais à BoursoBank, ne détient aucune clé courtier\n> et n'envoie aucun ordre réel. Document purement informatif à vérifier manuellement.\n\n- **Date de clôture Euronext analysée :** `2026-12-28`\n- **Prochaine ouverture Euronext :** `2026-12-29` (règlement T+2 : `2026-12-31`)\n- **Jour de rééquilibrage fin de mois :** `NON` (prochain : `2026-12-31`)\n- **Contrôle horloge NTP (`horloge.py`) :** `ABSTENTION_HORLOGE` — Derive horloge locale detectee (ecart max=0.88 s > 30 s ou sonde BCE/Fed hors ligne) — ordre live bloque par securite.\n- **Mode de trésorerie défensive :** `cash_estr` (proxy historique `XEON.DE` = `CSH2.PA` PEA moins 0,10 %/an TER)\n\n## 1. État du marché & signaux causaux V2.9\n- `CW8.PA` clôture : **719.02 €** (SMA200 : `676.89` €, vol blend 20j/60j : `18.41 %`)\n- `XEON.DE` net TER (proxy `CSH2.PA`) : **148.67 €**\n- Macro US causale (`t−1`) : `VIX = 14.82` · Pente `TNX−IRX = +0.698`\n- **`CW8_VOL_OVERLAY` (cible 18 % vol, bande morte 15 %) :** cible CW8 = `97.8 %`\n- **`ML_REGIME_WF` (logistique L2=25 purgée 21j, bande morte 20 %) :** `p_stress = 63.5 %` ⇒ cible CW8 = `53.8 %`\n\n## 2. Double suivi virtuel 2026 (10 000 € fictifs, BoursoMarkets)\n- **CW8_VOL_OVERLAY (10 k€) :** `11648.27 €` (`+16.48 %`) · Frais : `4.57 €` · Statut : `HORS_FIN_DE_MOIS`\n- **ML_REGIME_WF (10 k€) :** `11403.25 €` (`+14.03 %`) · Frais : `34.27 €` · Statut : `HORS_FIN_DE_MOIS`\n\n## 3. Ordres manuels suggérés (compte 10 000 € `CW8_VOL_OVERLAY`)\n- **ABSTENTION_HORLOGE** : Aucun ordre live suggéré tant que la dérive d'horloge dépasse 30 s.\n\n---\n*Gouvernance : `AUTO_PROMOTE_LIVE = False` · Verdict statistique global : NO-GO argent réel tant que la validation prospective post-2026-12-29 n'est pas confirmée.*\n"
 }

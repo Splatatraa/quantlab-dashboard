@@ -1,9 +1,9 @@
 {
   "version": "V4.0",
-  "generated_utc": "2026-12-29T21:47:20.409959+00:00",
+  "generated_utc": "2026-12-30T06:50:47.229836+00:00",
   "mode": "live",
   "paper_start_date": "2026-01-01",
-  "as_of_date": "2026-12-29",
+  "as_of_date": "2026-12-28",
   "fee_profile": "pro_015",
   "tracked_strategies": [
     "CARVER_TREND_HRP",
@@ -16,62 +16,62 @@
     1000
   ],
   "live_clock_check": {
-    "valid": false,
-    "decision": "ABSTENTION_HORLOGE",
-    "reason": "Derive horloge locale detectee (ecart max=0.68 s > 30 s ou sonde hors ligne) — mode live en abstention securitaire (conforme sur GitHub Actions Ubuntu).",
-    "drift_seconds": 0.68,
+    "valid": true,
+    "decision": "HORLOGE_CONFORME",
+    "reason": "Horloge NTP conforme (ecart max=0.62 s <= 30 s).",
+    "drift_seconds": 0.62,
     "probes": [
       {
         "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
         "ok": true,
-        "utc": "2026-12-29T21:47:19.381851+00:00",
+        "utc": "2026-12-30T06:50:46.383894+00:00",
         "code": 200,
-        "rtt": 0.586,
-        "date": "Tue, 29 Dec 2026 21:47:19 GMT",
+        "rtt": 0.471,
+        "date": "Wed, 30 Dec 2026 06:50:46 GMT",
         "age": "0",
-        "skew": -0.675
+        "skew": -0.619
       },
       {
         "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-        "ok": false,
-        "utc": "2026-12-29T21:47:19.387243+00:00",
+        "ok": true,
+        "utc": "2026-12-30T06:50:46.381581+00:00",
         "code": 200,
-        "rtt": 0.046,
-        "date": "Tue, 29 Dec 2026 21:47:19 GMT",
-        "age": "3",
-        "skew": -0.41
+        "rtt": 0.139,
+        "date": "Wed, 30 Dec 2026 06:50:46 GMT",
+        "age": "0",
+        "skew": -0.451
       }
     ],
-    "utc_checked": "2026-12-29T21:47:19.968591+00:00"
+    "utc_checked": "2026-12-30T06:50:46.855975+00:00"
   },
   "crypto_bear_gate": {
     "active": true,
     "symbol": "BTC-EUR",
-    "btc_close_eur": 45186.2,
-    "btc_sma200_eur": 61264.99,
+    "btc_close_eur": 45878.77,
+    "btc_sma200_eur": 61359.37,
     "status_label": "Crypto: 0.0% (BEAR GATE ACTIVE: BTC < SMA200)"
   },
   "live_class_weights": {
     "Equities": 0.0216,
     "Gold": 0.0,
-    "Bonds": 0.3826,
+    "Bonds": 0.3831,
     "Commodities": 0.0006,
-    "CashYield": 0.5951,
+    "CashYield": 0.5947,
     "Crypto": 0.0
   },
   "live_class_weights_meta": {
-    "Equities": 0.0111,
+    "Equities": 0.011,
     "Gold": 0.0,
-    "Bonds": 0.2039,
+    "Bonds": 0.2043,
     "Commodities": 0.0004,
-    "CashYield": 0.7846,
+    "CashYield": 0.7843,
     "Crypto": 0.0
   },
   "ledger_chain": {
     "ok": true,
-    "entries": 98,
-    "appended_this_run": 0,
-    "head_sha256": "7a6d5a88706a970274eb665f541b9b899f52f28352aadc1dd14e1b94a4bdf774"
+    "entries": 99,
+    "appended_this_run": 1,
+    "head_sha256": "1bacebfab8a4fbbae50808296c8acbb468ec4c21fd3b952654b7dbcbc36abf5d"
   },
   "accounts_by_capital": {
     "100": {
@@ -79,22 +79,22 @@
         "account_id": "CARVER_TREND_HRP_100EUR",
         "strategy": "CARVER_TREND_HRP",
         "initial_capital_eur": 100.0,
-        "final_equity_eur": 97.1,
-        "net_return_2026": -0.029,
-        "cagr": -0.028887,
-        "sharpe": -1.1161,
-        "sortino": -1.3546,
+        "final_equity_eur": 97.14,
+        "net_return_2026": -0.02859,
+        "cagr": -0.02859,
+        "sharpe": -1.1022,
+        "sortino": -1.3379,
         "max_dd": 0.047681,
-        "calmar": -0.6058,
-        "ann_turnover": 9.1709,
+        "calmar": -0.5996,
+        "ann_turnover": 9.2066,
         "total_fees_eur": 2.73,
         "orders": 211,
         "last_class_weights": {
           "Equities": 0.0107,
           "Gold": 0.0,
-          "Bonds": 0.3826,
+          "Bonds": 0.3831,
           "Commodities": 0.0023,
-          "CashYield": 0.6043,
+          "CashYield": 0.6039,
           "Crypto": 0.0
         },
         "btc_bear_gate_active": true,
@@ -106,7 +106,7 @@
             "entry_date": "2026-01-02",
             "qty": 0.00014,
             "entry_price": 702.9658,
-            "last_close": 719.96,
+            "last_close": 719.02,
             "value": 0.1,
             "weight": 0.001,
             "unrealized_pnl": 0.0
@@ -118,7 +118,7 @@
             "entry_date": "2026-01-02",
             "qty": 0.006488,
             "entry_price": 35.5837,
-            "last_close": 34.505,
+            "last_close": 34.425,
             "value": 0.22,
             "weight": 0.0023,
             "unrealized_pnl": -0.01
@@ -130,10 +130,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.004183,
             "entry_price": 217.5335,
-            "last_close": 225.25,
-            "value": 0.94,
-            "weight": 0.0097,
-            "unrealized_pnl": 0.03
+            "last_close": 223.35,
+            "value": 0.93,
+            "weight": 0.0096,
+            "unrealized_pnl": 0.02
           },
           {
             "symbol": "SXRM.DE",
@@ -142,10 +142,10 @@
             "entry_date": "2026-10-26",
             "qty": 0.042691,
             "entry_price": 152.5256,
-            "last_close": 151.82,
-            "value": 6.48,
-            "weight": 0.0667,
-            "unrealized_pnl": -0.03
+            "last_close": 152.1,
+            "value": 6.49,
+            "weight": 0.0668,
+            "unrealized_pnl": -0.02
           },
           {
             "symbol": "XEON.DE",
@@ -154,10 +154,10 @@
             "entry_date": "2026-12-21",
             "qty": 0.389387,
             "entry_price": 148.6551,
-            "last_close": 148.7135,
-            "value": 57.91,
-            "weight": 0.5964,
-            "unrealized_pnl": 0.02
+            "last_close": 148.6738,
+            "value": 57.89,
+            "weight": 0.596,
+            "unrealized_pnl": 0.01
           },
           {
             "symbol": "XGLE.DE",
@@ -166,10 +166,10 @@
             "entry_date": "2026-11-02",
             "qty": 0.139764,
             "entry_price": 220.1741,
-            "last_close": 219.45,
-            "value": 30.67,
-            "weight": 0.3159,
-            "unrealized_pnl": -0.1
+            "last_close": 219.83,
+            "value": 30.72,
+            "weight": 0.3163,
+            "unrealized_pnl": -0.05
           }
         ],
         "recent_trades": [
@@ -510,22 +510,22 @@
         "account_id": "CARVER_HRP_META_100EUR",
         "strategy": "CARVER_HRP_META",
         "initial_capital_eur": 100.0,
-        "final_equity_eur": 99.36,
-        "net_return_2026": -0.006408,
-        "cagr": -0.006383,
-        "sharpe": -0.428,
-        "sortino": -0.5345,
+        "final_equity_eur": 99.37,
+        "net_return_2026": -0.006333,
+        "cagr": -0.006333,
+        "sharpe": -0.4238,
+        "sortino": -0.5292,
         "max_dd": 0.018063,
-        "calmar": -0.3534,
-        "ann_turnover": 5.2186,
+        "calmar": -0.3506,
+        "ann_turnover": 5.2392,
         "total_fees_eur": 1.57,
         "orders": 165,
         "last_class_weights": {
           "Equities": 0.0142,
           "Gold": 0.0,
-          "Bonds": 0.2039,
+          "Bonds": 0.2043,
           "Commodities": 0.0078,
-          "CashYield": 0.774,
+          "CashYield": 0.7737,
           "Crypto": 0.0
         },
         "btc_bear_gate_active": true,
@@ -537,10 +537,10 @@
             "entry_date": "2026-01-12",
             "qty": 0.001233,
             "entry_price": 699.2794,
-            "last_close": 719.96,
+            "last_close": 719.02,
             "value": 0.89,
             "weight": 0.0089,
-            "unrealized_pnl": 0.03
+            "unrealized_pnl": 0.02
           },
           {
             "symbol": "EXXY.DE",
@@ -549,10 +549,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.022543,
             "entry_price": 35.1445,
-            "last_close": 34.505,
+            "last_close": 34.425,
             "value": 0.78,
             "weight": 0.0078,
-            "unrealized_pnl": -0.01
+            "unrealized_pnl": -0.02
           },
           {
             "symbol": "JPN.PA",
@@ -561,10 +561,10 @@
             "entry_date": "2026-01-12",
             "qty": 0.002342,
             "entry_price": 209.4784,
-            "last_close": 225.25,
-            "value": 0.53,
+            "last_close": 223.35,
+            "value": 0.52,
             "weight": 0.0053,
-            "unrealized_pnl": 0.04
+            "unrealized_pnl": 0.03
           },
           {
             "symbol": "SXRM.DE",
@@ -573,10 +573,10 @@
             "entry_date": "2026-10-26",
             "qty": 0.022282,
             "entry_price": 152.5319,
-            "last_close": 151.82,
-            "value": 3.38,
-            "weight": 0.034,
-            "unrealized_pnl": -0.02
+            "last_close": 152.1,
+            "value": 3.39,
+            "weight": 0.0341,
+            "unrealized_pnl": -0.01
           },
           {
             "symbol": "XEON.DE",
@@ -585,10 +585,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.517129,
             "entry_price": 147.9612,
-            "last_close": 148.7135,
-            "value": 76.9,
-            "weight": 0.774,
-            "unrealized_pnl": 0.39
+            "last_close": 148.6738,
+            "value": 76.88,
+            "weight": 0.7737,
+            "unrealized_pnl": 0.37
           },
           {
             "symbol": "XGLE.DE",
@@ -597,10 +597,10 @@
             "entry_date": "2026-11-02",
             "qty": 0.076915,
             "entry_price": 220.2632,
-            "last_close": 219.45,
-            "value": 16.88,
-            "weight": 0.1699,
-            "unrealized_pnl": -0.06
+            "last_close": 219.83,
+            "value": 16.91,
+            "weight": 0.1702,
+            "unrealized_pnl": -0.03
           }
         ],
         "recent_trades": [
@@ -941,20 +941,20 @@
         "account_id": "PORTFOLIO_60_40_EUR_100EUR",
         "strategy": "PORTFOLIO_60_40_EUR",
         "initial_capital_eur": 100.0,
-        "final_equity_eur": 109.98,
-        "net_return_2026": 0.099759,
-        "cagr": 0.099346,
-        "sharpe": 1.1076,
-        "sortino": 1.7348,
+        "final_equity_eur": 109.95,
+        "net_return_2026": 0.099512,
+        "cagr": 0.099512,
+        "sharpe": 1.1072,
+        "sortino": 1.7343,
         "max_dd": 0.047695,
-        "calmar": 2.0829,
-        "ann_turnover": 0.4745,
+        "calmar": 2.0864,
+        "ann_turnover": 0.4765,
         "total_fees_eur": 0.15,
         "orders": 2,
         "last_class_weights": {
-          "Equities": 0.6442,
+          "Equities": 0.6435,
           "Gold": 0.0,
-          "Bonds": 0.3558,
+          "Bonds": 0.3565,
           "Commodities": 0.0,
           "CashYield": 0.0,
           "Crypto": 0.0
@@ -968,10 +968,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.098401,
             "entry_price": 608.8309,
-            "last_close": 719.96,
-            "value": 70.84,
-            "weight": 0.6442,
-            "unrealized_pnl": 10.94
+            "last_close": 719.02,
+            "value": 70.75,
+            "weight": 0.6435,
+            "unrealized_pnl": 10.84
           },
           {
             "symbol": "XGLE.DE",
@@ -980,10 +980,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.178311,
             "entry_price": 223.99,
-            "last_close": 219.45,
-            "value": 39.13,
-            "weight": 0.3558,
-            "unrealized_pnl": -0.81
+            "last_close": 219.83,
+            "value": 39.2,
+            "weight": 0.3565,
+            "unrealized_pnl": -0.74
           }
         ],
         "recent_trades": [
@@ -1016,14 +1016,14 @@
         "account_id": "CW8_BH_100EUR",
         "strategy": "CW8_BH",
         "initial_capital_eur": 100.0,
-        "final_equity_eur": 118.08,
-        "net_return_2026": 0.180757,
-        "cagr": 0.179982,
-        "sharpe": 1.3282,
-        "sortino": 2.0556,
+        "final_equity_eur": 117.92,
+        "net_return_2026": 0.179216,
+        "cagr": 0.179216,
+        "sharpe": 1.3209,
+        "sortino": 2.0442,
         "max_dd": 0.075544,
-        "calmar": 2.3825,
-        "ann_turnover": 0.4564,
+        "calmar": 2.3724,
+        "ann_turnover": 0.4583,
         "total_fees_eur": 0.15,
         "orders": 1,
         "last_class_weights": {
@@ -1043,10 +1043,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.164003,
             "entry_price": 608.8309,
-            "last_close": 719.96,
-            "value": 118.08,
+            "last_close": 719.02,
+            "value": 117.92,
             "weight": 1.0,
-            "unrealized_pnl": 18.23
+            "unrealized_pnl": 18.07
           }
         ],
         "recent_trades": [
@@ -1070,22 +1070,22 @@
         "account_id": "CARVER_TREND_HRP_1000EUR",
         "strategy": "CARVER_TREND_HRP",
         "initial_capital_eur": 1000.0,
-        "final_equity_eur": 974.22,
-        "net_return_2026": -0.025785,
-        "cagr": -0.025684,
-        "sharpe": -0.9875,
-        "sortino": -1.2156,
+        "final_equity_eur": 974.64,
+        "net_return_2026": -0.025356,
+        "cagr": -0.025356,
+        "sharpe": -0.9727,
+        "sortino": -1.1974,
         "max_dd": 0.044445,
-        "calmar": -0.5779,
-        "ann_turnover": 9.4515,
+        "calmar": -0.5705,
+        "ann_turnover": 9.4884,
         "total_fees_eur": 28.21,
         "orders": 323,
         "last_class_weights": {
           "Equities": 0.0216,
           "Gold": 0.0,
-          "Bonds": 0.3826,
+          "Bonds": 0.3831,
           "Commodities": 0.0006,
-          "CashYield": 0.5951,
+          "CashYield": 0.5947,
           "Crypto": 0.0
         },
         "btc_bear_gate_active": true,
@@ -1097,10 +1097,10 @@
             "entry_date": "2026-12-21",
             "qty": 0.145782,
             "entry_price": 7.269,
-            "last_close": 7.191,
-            "value": 1.05,
+            "last_close": 7.121,
+            "value": 1.04,
             "weight": 0.0011,
-            "unrealized_pnl": -0.01
+            "unrealized_pnl": -0.02
           },
           {
             "symbol": "CW8.PA",
@@ -1109,10 +1109,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.012632,
             "entry_price": 715.1444,
-            "last_close": 719.96,
-            "value": 9.09,
+            "last_close": 719.02,
+            "value": 9.08,
             "weight": 0.0093,
-            "unrealized_pnl": 0.06
+            "unrealized_pnl": 0.05
           },
           {
             "symbol": "EXXY.DE",
@@ -1121,7 +1121,7 @@
             "entry_date": "2026-01-02",
             "qty": 0.017101,
             "entry_price": 35.5899,
-            "last_close": 34.505,
+            "last_close": 34.425,
             "value": 0.59,
             "weight": 0.0006,
             "unrealized_pnl": -0.02
@@ -1133,10 +1133,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.020685,
             "entry_price": 221.2569,
-            "last_close": 225.25,
-            "value": 4.66,
-            "weight": 0.0048,
-            "unrealized_pnl": 0.08
+            "last_close": 223.35,
+            "value": 4.62,
+            "weight": 0.0047,
+            "unrealized_pnl": 0.04
           },
           {
             "symbol": "MSE.PA",
@@ -1145,10 +1145,10 @@
             "entry_date": "2026-12-28",
             "qty": 0.08713,
             "entry_price": 71.43,
-            "last_close": 71.96,
-            "value": 6.27,
+            "last_close": 71.89,
+            "value": 6.26,
             "weight": 0.0064,
-            "unrealized_pnl": 0.05
+            "unrealized_pnl": 0.04
           },
           {
             "symbol": "SXRM.DE",
@@ -1157,10 +1157,10 @@
             "entry_date": "2026-10-26",
             "qty": 0.42832,
             "entry_price": 152.4935,
-            "last_close": 151.82,
-            "value": 65.03,
-            "weight": 0.0667,
-            "unrealized_pnl": -0.29
+            "last_close": 152.1,
+            "value": 65.15,
+            "weight": 0.0668,
+            "unrealized_pnl": -0.17
           },
           {
             "symbol": "XEON.DE",
@@ -1169,10 +1169,10 @@
             "entry_date": "2026-12-21",
             "qty": 3.898756,
             "entry_price": 148.6539,
-            "last_close": 148.7135,
-            "value": 579.8,
-            "weight": 0.5951,
-            "unrealized_pnl": 0.23
+            "last_close": 148.6738,
+            "value": 579.64,
+            "weight": 0.5947,
+            "unrealized_pnl": 0.08
           },
           {
             "symbol": "XGLE.DE",
@@ -1181,10 +1181,10 @@
             "entry_date": "2026-11-02",
             "qty": 1.402265,
             "entry_price": 220.132,
-            "last_close": 219.45,
-            "value": 307.73,
-            "weight": 0.3159,
-            "unrealized_pnl": -0.96
+            "last_close": 219.83,
+            "value": 308.26,
+            "weight": 0.3163,
+            "unrealized_pnl": -0.42
           }
         ],
         "recent_trades": [
@@ -1525,22 +1525,22 @@
         "account_id": "CARVER_HRP_META_1000EUR",
         "strategy": "CARVER_HRP_META",
         "initial_capital_eur": 1000.0,
-        "final_equity_eur": 988.38,
-        "net_return_2026": -0.01162,
-        "cagr": -0.011574,
-        "sharpe": -0.7726,
-        "sortino": -0.9386,
+        "final_equity_eur": 988.49,
+        "net_return_2026": -0.011506,
+        "cagr": -0.011506,
+        "sharpe": -0.7665,
+        "sortino": -0.9311,
         "max_dd": 0.022816,
-        "calmar": -0.5073,
-        "ann_turnover": 5.5168,
+        "calmar": -0.5043,
+        "ann_turnover": 5.5385,
         "total_fees_eur": 16.56,
         "orders": 244,
         "last_class_weights": {
-          "Equities": 0.0111,
+          "Equities": 0.011,
           "Gold": 0.0,
-          "Bonds": 0.2039,
+          "Bonds": 0.2043,
           "Commodities": 0.0004,
-          "CashYield": 0.7846,
+          "CashYield": 0.7843,
           "Crypto": 0.0
         },
         "btc_bear_gate_active": true,
@@ -1552,10 +1552,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.00719,
             "entry_price": 714.8643,
-            "last_close": 719.96,
-            "value": 5.18,
+            "last_close": 719.02,
+            "value": 5.17,
             "weight": 0.0052,
-            "unrealized_pnl": 0.04
+            "unrealized_pnl": 0.03
           },
           {
             "symbol": "EXXY.DE",
@@ -1564,7 +1564,7 @@
             "entry_date": "2026-01-02",
             "qty": 0.010335,
             "entry_price": 35.1833,
-            "last_close": 34.505,
+            "last_close": 34.425,
             "value": 0.36,
             "weight": 0.0004,
             "unrealized_pnl": -0.01
@@ -1576,10 +1576,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.011092,
             "entry_price": 220.9652,
-            "last_close": 225.25,
-            "value": 2.5,
+            "last_close": 223.35,
+            "value": 2.48,
             "weight": 0.0025,
-            "unrealized_pnl": 0.05
+            "unrealized_pnl": 0.03
           },
           {
             "symbol": "MSE.PA",
@@ -1588,7 +1588,7 @@
             "entry_date": "2026-12-28",
             "qty": 0.045298,
             "entry_price": 71.43,
-            "last_close": 71.96,
+            "last_close": 71.89,
             "value": 3.26,
             "weight": 0.0033,
             "unrealized_pnl": 0.02
@@ -1600,10 +1600,10 @@
             "entry_date": "2026-10-26",
             "qty": 0.221664,
             "entry_price": 152.5291,
-            "last_close": 151.82,
-            "value": 33.65,
-            "weight": 0.034,
-            "unrealized_pnl": -0.16
+            "last_close": 152.1,
+            "value": 33.72,
+            "weight": 0.0341,
+            "unrealized_pnl": -0.1
           },
           {
             "symbol": "XEON.DE",
@@ -1612,10 +1612,10 @@
             "entry_date": "2026-01-02",
             "qty": 5.214849,
             "entry_price": 148.0289,
-            "last_close": 148.7135,
-            "value": 775.52,
-            "weight": 0.7846,
-            "unrealized_pnl": 3.57
+            "last_close": 148.6738,
+            "value": 775.31,
+            "weight": 0.7843,
+            "unrealized_pnl": 3.36
           },
           {
             "symbol": "XGLE.DE",
@@ -1624,10 +1624,10 @@
             "entry_date": "2026-11-02",
             "qty": 0.765169,
             "entry_price": 220.4075,
-            "last_close": 219.45,
-            "value": 167.92,
-            "weight": 0.1699,
-            "unrealized_pnl": -0.73
+            "last_close": 219.83,
+            "value": 168.21,
+            "weight": 0.1702,
+            "unrealized_pnl": -0.44
           }
         ],
         "recent_trades": [
@@ -1691,7 +1691,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "SELL",
-            "qty": 0.543995,
+            "qty": 0.543996,
             "price": 148.308,
             "notional": 80.68,
             "fee": 0.121,
@@ -1801,7 +1801,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "BUY",
-            "qty": 0.424078,
+            "qty": 0.424079,
             "price": 148.4643,
             "notional": 62.96,
             "fee": 0.0944,
@@ -1823,7 +1823,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "SELL",
-            "qty": 1.760742,
+            "qty": 1.760743,
             "price": 148.5331,
             "notional": 261.53,
             "fee": 0.3923,
@@ -1834,7 +1834,7 @@
             "symbol": "SXRM.DE",
             "asset_class": "Bonds",
             "side": "BUY",
-            "qty": 0.3836,
+            "qty": 0.383601,
             "price": 153.15,
             "notional": 58.75,
             "fee": 0.0881,
@@ -1845,7 +1845,7 @@
             "symbol": "XGLE.DE",
             "asset_class": "Bonds",
             "side": "BUY",
-            "qty": 0.915198,
+            "qty": 0.915199,
             "price": 222.34,
             "notional": 203.49,
             "fee": 0.3052,
@@ -1867,7 +1867,7 @@
             "symbol": "SXRM.DE",
             "asset_class": "Bonds",
             "side": "SELL",
-            "qty": 0.177665,
+            "qty": 0.177666,
             "price": 152.425,
             "notional": 27.08,
             "fee": 0.0406,
@@ -1878,7 +1878,7 @@
             "symbol": "XGLE.DE",
             "asset_class": "Bonds",
             "side": "SELL",
-            "qty": 0.234529,
+            "qty": 0.23453,
             "price": 221.27,
             "notional": 51.89,
             "fee": 0.0778,
@@ -1955,7 +1955,7 @@
             "symbol": "XEON.DE",
             "asset_class": "CashYield",
             "side": "BUY",
-            "qty": 2.06382,
+            "qty": 2.063821,
             "price": 148.6748,
             "notional": 306.84,
             "fee": 0.4603,
@@ -1968,20 +1968,20 @@
         "account_id": "PORTFOLIO_60_40_EUR_1000EUR",
         "strategy": "PORTFOLIO_60_40_EUR",
         "initial_capital_eur": 1000.0,
-        "final_equity_eur": 1099.76,
-        "net_return_2026": 0.09976,
-        "cagr": 0.099347,
-        "sharpe": 1.1076,
-        "sortino": 1.7348,
+        "final_equity_eur": 1099.51,
+        "net_return_2026": 0.099513,
+        "cagr": 0.099513,
+        "sharpe": 1.1072,
+        "sortino": 1.7343,
         "max_dd": 0.047695,
-        "calmar": 2.0829,
-        "ann_turnover": 0.4745,
+        "calmar": 2.0864,
+        "ann_turnover": 0.4765,
         "total_fees_eur": 1.5,
         "orders": 2,
         "last_class_weights": {
-          "Equities": 0.6442,
+          "Equities": 0.6435,
           "Gold": 0.0,
-          "Bonds": 0.3558,
+          "Bonds": 0.3565,
           "Commodities": 0.0,
           "CashYield": 0.0,
           "Crypto": 0.0
@@ -1995,10 +1995,10 @@
             "entry_date": "2026-01-02",
             "qty": 0.984019,
             "entry_price": 608.8309,
-            "last_close": 719.96,
-            "value": 708.45,
-            "weight": 0.6442,
-            "unrealized_pnl": 109.35
+            "last_close": 719.02,
+            "value": 707.53,
+            "weight": 0.6435,
+            "unrealized_pnl": 108.43
           },
           {
             "symbol": "XGLE.DE",
@@ -2007,10 +2007,10 @@
             "entry_date": "2026-01-02",
             "qty": 1.783119,
             "entry_price": 223.99,
-            "last_close": 219.45,
-            "value": 391.31,
-            "weight": 0.3558,
-            "unrealized_pnl": -8.1
+            "last_close": 219.83,
+            "value": 391.98,
+            "weight": 0.3565,
+            "unrealized_pnl": -7.42
           }
         ],
         "recent_trades": [
@@ -2043,14 +2043,14 @@
         "account_id": "CW8_BH_1000EUR",
         "strategy": "CW8_BH",
         "initial_capital_eur": 1000.0,
-        "final_equity_eur": 1180.76,
-        "net_return_2026": 0.180758,
-        "cagr": 0.179982,
-        "sharpe": 1.3282,
-        "sortino": 2.0556,
+        "final_equity_eur": 1179.22,
+        "net_return_2026": 0.179216,
+        "cagr": 0.179216,
+        "sharpe": 1.3209,
+        "sortino": 2.0442,
         "max_dd": 0.075544,
-        "calmar": 2.3825,
-        "ann_turnover": 0.4564,
+        "calmar": 2.3724,
+        "ann_turnover": 0.4583,
         "total_fees_eur": 1.5,
         "orders": 1,
         "last_class_weights": {
@@ -2070,10 +2070,10 @@
             "entry_date": "2026-01-02",
             "qty": 1.640032,
             "entry_price": 608.8309,
-            "last_close": 719.96,
-            "value": 1180.76,
+            "last_close": 719.02,
+            "value": 1179.22,
             "weight": 1.0,
-            "unrealized_pnl": 182.26
+            "unrealized_pnl": 180.71
           }
         ],
         "recent_trades": [
@@ -2347,8 +2347,7 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-28",
-        "2026-12-29"
+        "2026-12-28"
       ],
       "series": {
         "CARVER_TREND_HRP": [
@@ -2603,8 +2602,7 @@
           97.21,
           97.1,
           97.1,
-          97.14,
-          97.1
+          97.14
         ],
         "CARVER_HRP_META": [
           99.76,
@@ -2858,8 +2856,7 @@
           99.39,
           99.34,
           99.35,
-          99.37,
-          99.36
+          99.37
         ],
         "PORTFOLIO_60_40_EUR": [
           99.21,
@@ -3113,8 +3110,7 @@
           108.88,
           109.33,
           109.77,
-          109.95,
-          109.98
+          109.95
         ],
         "CW8_BH": [
           99.51,
@@ -3368,8 +3364,7 @@
           116.04,
           116.89,
           117.62,
-          117.92,
-          118.08
+          117.92
         ]
       }
     },
@@ -3626,8 +3621,7 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-28",
-        "2026-12-29"
+        "2026-12-28"
       ],
       "series": {
         "CARVER_TREND_HRP": [
@@ -3882,8 +3876,7 @@
           975.19,
           974.13,
           974.14,
-          974.64,
-          974.22
+          974.64
         ],
         "CARVER_HRP_META": [
           997.51,
@@ -4137,8 +4130,7 @@
           988.67,
           988.14,
           988.15,
-          988.49,
-          988.38
+          988.49
         ],
         "PORTFOLIO_60_40_EUR": [
           992.09,
@@ -4392,8 +4384,7 @@
           1088.75,
           1093.25,
           1097.66,
-          1099.51,
-          1099.76
+          1099.51
         ],
         "CW8_BH": [
           995.1,
@@ -4647,11 +4638,10 @@
           1160.39,
           1168.9,
           1176.25,
-          1179.22,
-          1180.76
+          1179.22
         ]
       }
     }
   },
-  "report_markdown": "# QUANTLAB V4.0 — RAPPORT QUOTIDIEN ALL-WEATHER MULTI-ACTIFS EUR (100 € & 1 000 €)\n\n> **SIMULATION FICTIVE — AUCUN ORDRE RÉEL**\n> Paper trading 100 % gratuit sur univers EU-UCITS EUR (zéro frais de change, zéro clé API courtier, zéro levier).\n\n- **Date de clôture Euronext/Xetra :** `2026-12-29` (suivi YTD depuis `2026-01-01`)\n- **Mode d'exécution :** `live` · Profil frais : `Pro 0,15 % / côté` (XEON.DE net `-0,10 %/an` TER)\n- **Contrôle horloge NTP (`horloge.py`) :** `ABSTENTION_HORLOGE` — Derive horloge locale detectee (ecart max=0.68 s > 30 s ou sonde hors ligne) — mode live en abstention securitaire (conforme sur GitHub Actions Ubuntu).\n- **Intégrité ledger SHA-256 :** `98 entrées` (`ok=True`, head=`7a6d5a88706a...`)\n- **Porte Ours Crypto (`BTC-EUR < SMA200`) :** `ACTIVE` (`BTC-EUR = 45186.20 €` vs `SMA200 = 61264.99 €`)\n\n## 1. Répartition Live par Classe d'Actifs (`CARVER_TREND_HRP`)\n\n- **Actions EUR (`CW8/MSE/JPN/AEEM`) :** `2.2 %`\n- **Or Physique EUR (`4GLD.DE`) :** `0.0 %`\n- **Obligations Souveraines (`XGLE/SXRM`) :** `38.3 %`\n- **Matières Premières (`EXXY.DE`) :** `0.1 %`\n- **Trésorerie €STR (`XEON.DE` + espèces) :** `59.5 %`\n- **Crypto: 0.0% (BEAR GATE ACTIVE: BTC < SMA200)**\n\n## 2a. Portefeuilles Virtuels 100 € (YTD 2026 — EU-UCITS EUR)\n\n| Stratégie / Témoin | Départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Sharpe | Max DD | Turnover/an | Frais (€) |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| **CARVER_TREND_HRP** | 100.00 € | **97.10 €** | -2.90 € | -2.90 % | -1.12 | 4.8 % | 9.17× | 2.73 € |\n| **CARVER_HRP_META** | 100.00 € | **99.36 €** | -0.64 € | -0.64 % | -0.43 | 1.8 % | 5.22× | 1.57 € |\n| **PORTFOLIO_60_40_EUR** | 100.00 € | **109.98 €** | +9.98 € | +9.98 % | 1.11 | 4.8 % | 0.47× | 0.15 € |\n| **CW8_BH** | 100.00 € | **118.08 €** | +18.08 € | +18.08 % | 1.33 | 7.6 % | 0.46× | 0.15 € |\n\n## 2b. Portefeuilles Virtuels 1 000 € (YTD 2026 — EU-UCITS EUR)\n\n| Stratégie / Témoin | Départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Sharpe | Max DD | Turnover/an | Frais (€) |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| **CARVER_TREND_HRP** | 1000.00 € | **974.22 €** | -25.78 € | -2.58 % | -0.99 | 4.4 % | 9.45× | 28.21 € |\n| **CARVER_HRP_META** | 1000.00 € | **988.38 €** | -11.62 € | -1.16 % | -0.77 | 2.3 % | 5.52× | 16.56 € |\n| **PORTFOLIO_60_40_EUR** | 1000.00 € | **1099.76 €** | +99.76 € | +9.98 % | 1.11 | 4.8 % | 0.47× | 1.50 € |\n| **CW8_BH** | 1000.00 € | **1180.76 €** | +180.76 € | +18.08 % | 1.33 | 7.6 % | 0.46× | 1.50 € |\n\n## 3. Positions Actuelles (`1 000 €` · `CARVER_TREND_HRP` & `CARVER_HRP_META`)\n\n### `CARVER_TREND_HRP`\n| Actif | Classe | Poids | Qté | Clôture (€) | Valeur (€) | PnL latent (€) |\n|---|---|---:|---:|---:|---:|---:|\n| `AEEM.PA` | Equities | 0.1 % | 0.145782 | 7.19 | 1.05 € | -0.01 € |\n| `CW8.PA` | Equities | 0.9 % | 0.012632 | 719.96 | 9.09 € | +0.06 € |\n| `EXXY.DE` | Commodities | 0.1 % | 0.017101 | 34.51 | 0.59 € | -0.02 € |\n| `JPN.PA` | Equities | 0.5 % | 0.020685 | 225.25 | 4.66 € | +0.08 € |\n| `MSE.PA` | Equities | 0.6 % | 0.087130 | 71.96 | 6.27 € | +0.05 € |\n| `SXRM.DE` | Bonds | 6.7 % | 0.428320 | 151.82 | 65.03 € | -0.29 € |\n| `XEON.DE` | CashYield | 59.5 % | 3.898756 | 148.71 | 579.80 € | +0.23 € |\n| `XGLE.DE` | Bonds | 31.6 % | 1.402265 | 219.45 | 307.73 € | -0.96 € |\n\n### `CARVER_HRP_META`\n| Actif | Classe | Poids | Qté | Clôture (€) | Valeur (€) | PnL latent (€) |\n|---|---|---:|---:|---:|---:|---:|\n| `CW8.PA` | Equities | 0.5 % | 0.007190 | 719.96 | 5.18 € | +0.04 € |\n| `EXXY.DE` | Commodities | 0.0 % | 0.010335 | 34.51 | 0.36 € | -0.01 € |\n| `JPN.PA` | Equities | 0.2 % | 0.011092 | 225.25 | 2.50 € | +0.05 € |\n| `MSE.PA` | Equities | 0.3 % | 0.045298 | 71.96 | 3.26 € | +0.02 € |\n| `SXRM.DE` | Bonds | 3.4 % | 0.221664 | 151.82 | 33.65 € | -0.16 € |\n| `XEON.DE` | CashYield | 78.5 % | 5.214849 | 148.71 | 775.52 € | +3.57 € |\n| `XGLE.DE` | Bonds | 17.0 % | 0.765169 | 219.45 | 167.92 € | -0.73 € |\n\n---\n*Avertissement : QuantLab V4.0 est un moteur de recherche & paper trading éducatif. Aucun ordre réel n'est transmis.*\n"
+  "report_markdown": "# QUANTLAB V4.0 — RAPPORT QUOTIDIEN ALL-WEATHER MULTI-ACTIFS EUR (100 € & 1 000 €)\n\n> **SIMULATION FICTIVE — AUCUN ORDRE RÉEL**\n> Paper trading 100 % gratuit sur univers EU-UCITS EUR (zéro frais de change, zéro clé API courtier, zéro levier).\n\n- **Date de clôture Euronext/Xetra :** `2026-12-28` (suivi YTD depuis `2026-01-01`)\n- **Mode d'exécution :** `live` · Profil frais : `Pro 0,15 % / côté` (XEON.DE net `-0,10 %/an` TER)\n- **Contrôle horloge NTP (`horloge.py`) :** `HORLOGE_CONFORME` — Horloge NTP conforme (ecart max=0.62 s <= 30 s).\n- **Intégrité ledger SHA-256 :** `99 entrées` (`ok=True`, head=`1bacebfab8a4...`)\n- **Porte Ours Crypto (`BTC-EUR < SMA200`) :** `ACTIVE` (`BTC-EUR = 45878.77 €` vs `SMA200 = 61359.37 €`)\n\n## 1. Répartition Live par Classe d'Actifs (`CARVER_TREND_HRP`)\n\n- **Actions EUR (`CW8/MSE/JPN/AEEM`) :** `2.2 %`\n- **Or Physique EUR (`4GLD.DE`) :** `0.0 %`\n- **Obligations Souveraines (`XGLE/SXRM`) :** `38.3 %`\n- **Matières Premières (`EXXY.DE`) :** `0.1 %`\n- **Trésorerie €STR (`XEON.DE` + espèces) :** `59.5 %`\n- **Crypto: 0.0% (BEAR GATE ACTIVE: BTC < SMA200)**\n\n## 2a. Portefeuilles Virtuels 100 € (YTD 2026 — EU-UCITS EUR)\n\n| Stratégie / Témoin | Départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Sharpe | Max DD | Turnover/an | Frais (€) |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| **CARVER_TREND_HRP** | 100.00 € | **97.14 €** | -2.86 € | -2.86 % | -1.10 | 4.8 % | 9.21× | 2.73 € |\n| **CARVER_HRP_META** | 100.00 € | **99.37 €** | -0.63 € | -0.63 % | -0.42 | 1.8 % | 5.24× | 1.57 € |\n| **PORTFOLIO_60_40_EUR** | 100.00 € | **109.95 €** | +9.95 € | +9.95 % | 1.11 | 4.8 % | 0.48× | 0.15 € |\n| **CW8_BH** | 100.00 € | **117.92 €** | +17.92 € | +17.92 % | 1.32 | 7.6 % | 0.46× | 0.15 € |\n\n## 2b. Portefeuilles Virtuels 1 000 € (YTD 2026 — EU-UCITS EUR)\n\n| Stratégie / Témoin | Départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Sharpe | Max DD | Turnover/an | Frais (€) |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n| **CARVER_TREND_HRP** | 1000.00 € | **974.64 €** | -25.36 € | -2.54 % | -0.97 | 4.4 % | 9.49× | 28.21 € |\n| **CARVER_HRP_META** | 1000.00 € | **988.49 €** | -11.51 € | -1.15 % | -0.77 | 2.3 % | 5.54× | 16.56 € |\n| **PORTFOLIO_60_40_EUR** | 1000.00 € | **1099.51 €** | +99.51 € | +9.95 % | 1.11 | 4.8 % | 0.48× | 1.50 € |\n| **CW8_BH** | 1000.00 € | **1179.22 €** | +179.22 € | +17.92 % | 1.32 | 7.6 % | 0.46× | 1.50 € |\n\n## 3. Positions Actuelles (`1 000 €` · `CARVER_TREND_HRP` & `CARVER_HRP_META`)\n\n### `CARVER_TREND_HRP`\n| Actif | Classe | Poids | Qté | Clôture (€) | Valeur (€) | PnL latent (€) |\n|---|---|---:|---:|---:|---:|---:|\n| `AEEM.PA` | Equities | 0.1 % | 0.145782 | 7.12 | 1.04 € | -0.02 € |\n| `CW8.PA` | Equities | 0.9 % | 0.012632 | 719.02 | 9.08 € | +0.05 € |\n| `EXXY.DE` | Commodities | 0.1 % | 0.017101 | 34.42 | 0.59 € | -0.02 € |\n| `JPN.PA` | Equities | 0.5 % | 0.020685 | 223.35 | 4.62 € | +0.04 € |\n| `MSE.PA` | Equities | 0.6 % | 0.087130 | 71.89 | 6.26 € | +0.04 € |\n| `SXRM.DE` | Bonds | 6.7 % | 0.428320 | 152.10 | 65.15 € | -0.17 € |\n| `XEON.DE` | CashYield | 59.5 % | 3.898756 | 148.67 | 579.64 € | +0.08 € |\n| `XGLE.DE` | Bonds | 31.6 % | 1.402265 | 219.83 | 308.26 € | -0.42 € |\n\n### `CARVER_HRP_META`\n| Actif | Classe | Poids | Qté | Clôture (€) | Valeur (€) | PnL latent (€) |\n|---|---|---:|---:|---:|---:|---:|\n| `CW8.PA` | Equities | 0.5 % | 0.007190 | 719.02 | 5.17 € | +0.03 € |\n| `EXXY.DE` | Commodities | 0.0 % | 0.010335 | 34.42 | 0.36 € | -0.01 € |\n| `JPN.PA` | Equities | 0.2 % | 0.011092 | 223.35 | 2.48 € | +0.03 € |\n| `MSE.PA` | Equities | 0.3 % | 0.045298 | 71.89 | 3.26 € | +0.02 € |\n| `SXRM.DE` | Bonds | 3.4 % | 0.221664 | 152.10 | 33.72 € | -0.10 € |\n| `XEON.DE` | CashYield | 78.4 % | 5.214849 | 148.67 | 775.31 € | +3.36 € |\n| `XGLE.DE` | Bonds | 17.0 % | 0.765169 | 219.83 | 168.21 € | -0.44 € |\n\n---\n*Avertissement : QuantLab V4.0 est un moteur de recherche & paper trading éducatif. Aucun ordre réel n'est transmis.*\n"
 }
