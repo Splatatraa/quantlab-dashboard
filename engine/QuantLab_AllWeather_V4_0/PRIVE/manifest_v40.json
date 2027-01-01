@@ -11,10 +11,10 @@
     },
     "AEEM_PA.csv": {
       "first_date": "2010-11-30",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "panel": "EU",
-      "rows": 4112,
-      "sha256": "cb2ebc24d8bb09f6530c5f83fbf361e6833ac9d7162e697d9148143fea15e411",
+      "rows": 4113,
+      "sha256": "b476b7781598cc83500ac4ab0b251261aed26f03b64b86c0bb77e704450398bf",
       "symbol": "AEEM.PA"
     },
     "BTC_EUR.csv": {
@@ -22,7 +22,7 @@
       "last_date": "2027-01-01",
       "panel": "EU",
       "rows": 3288,
-      "sha256": "33861ea53d068ec6a7245eec3997efe28006335c7a953b595a5ed487ebe6cc7b",
+      "sha256": "1b87bd15a989a55b29ad4096f242ef3474bf692ac31af620c1e7a4f7ef4f3ca8",
       "symbol": "BTC-EUR"
     },
     "BTC_USD.csv": {
@@ -30,15 +30,15 @@
       "last_date": "2027-01-01",
       "panel": "US",
       "rows": 4490,
-      "sha256": "3af25c7c473927115042847ec5fafeee888280663b551c3a0a3cfdeaacd2207b",
+      "sha256": "811f2e31585e85c0e07721b36792966353ceaae8949bcc9f9dd3d62a24e657ec",
       "symbol": "BTC-USD"
     },
     "CW8_PA.csv": {
       "first_date": "2010-01-04",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "panel": "EU",
-      "rows": 4345,
-      "sha256": "7687af14fee3b360ef4c54bf6b05a1b3cc2bd9c3f6375a0b7bfb9a237aad5c51",
+      "rows": 4346,
+      "sha256": "08e102e3f335a77e05a114eda3a94f27e21f2b890dbb1ef8421c505ca4dc4c60",
       "symbol": "CW8.PA"
     },
     "DBC.csv": {
@@ -46,7 +46,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "aaa9f6e9dbd18fd8deb9b26140142155dd40be94a235b579da695604d1cc330b",
+      "sha256": "edf572e1bcb408b5ca5ea8121b548fc71000993406a3525f62d854156c902e7c",
       "symbol": "DBC"
     },
     "EEM.csv": {
@@ -54,7 +54,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "f90eaaf76530ad7b2345323b732a1c9d0774b64960f8c87ae04d43346f0cfb6a",
+      "sha256": "2933f4ba88b06a5894b93b43725768d8d083012a922220bda50e2f65b42f42db",
       "symbol": "EEM"
     },
     "EFA.csv": {
@@ -62,7 +62,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "ec86e3c1e7b73378f947146617112a2062a3cd62fadf71036a451e1c6c3b8a56",
+      "sha256": "57d736d22431a793ca9feacd950f73a129e0673ce77b89ff301472b12f6e77b6",
       "symbol": "EFA"
     },
     "ETH_EUR.csv": {
@@ -70,7 +70,7 @@
       "last_date": "2027-01-01",
       "panel": "EU",
       "rows": 3288,
-      "sha256": "753a4b85345d7dcf747632a1fae3f891c93b396fe4079da7dc3994a220f5d8ab",
+      "sha256": "4d36cac222b03b42444fb730dbcc9125f9f49e9c9250d6a81e9197b57a3705f5",
       "symbol": "ETH-EUR"
     },
     "EXXY_DE.csv": {
@@ -94,23 +94,23 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "f31969120d75fa55ff81054fc69d2e238e711c4aaf4200c2039b6a1602d0520c",
+      "sha256": "eec69c8697be540af66d942577b5593fabcad7019f66a5c40bfe102bbebe122a",
       "symbol": "IEF"
     },
     "JPN_PA.csv": {
       "first_date": "2010-01-04",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "panel": "EU",
-      "rows": 4346,
-      "sha256": "9a1be851ee4595670ff293bd0dfaefbf7bc1f1ea3b7b725159fe0d0b86ea24e9",
+      "rows": 4347,
+      "sha256": "95a5e850c3a033b8fdc8691408fe9cf9b9e598e6879719e7bb932029256d8599",
       "symbol": "JPN.PA"
     },
     "MSE_PA.csv": {
       "first_date": "2010-01-04",
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "panel": "EU",
-      "rows": 4348,
-      "sha256": "2fc4435115a57c330a452aa964892cc1867d09d4be9d5790e4b5aad8640af6bf",
+      "rows": 4349,
+      "sha256": "b41e7b1522bbeffeb7d1c9f79314e8ebb277dcb9066f6cc330ed5561e6441107",
       "symbol": "MSE.PA"
     },
     "SHV.csv": {
@@ -118,7 +118,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5025,
-      "sha256": "e41080cba780cc73f08a6a92fffb0ceac9aae7ea66831b3edf3172725919871d",
+      "sha256": "5917d81428b1c69b124a2a86a5217d3693e2ad8888160521cd22ea7a84614945",
       "symbol": "SHV"
     },
     "SPY.csv": {
@@ -126,7 +126,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "604777e308ccd3efde1ba5600c42f1ceb066a4b0755214051817bd5808090581",
+      "sha256": "d3b1a8392d046debb2455ac9bc7ced83bdedba08d3f3334f471842ac5cd42c0a",
       "symbol": "SPY"
     },
     "SXRM_DE.csv": {
@@ -142,7 +142,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "477115b47c437d094310723dbc1f95533fbf34d62eb3efd61c111785254e82d4",
+      "sha256": "f3316d4f8091aa2f534ce67b5697a743290cfc520df0626c21c84fd861671617",
       "symbol": "TLT"
     },
     "VIX.csv": {
@@ -170,7 +170,7 @@
       "symbol": "XGLE.DE"
     }
   },
-  "generated_utc": "2027-01-01T07:16:06.661716+00:00",
+  "generated_utc": "2027-01-01T23:30:25.489919+00:00",
   "min_eligible_days": 200,
   "version": "V4.0",
   "vix_eu_lag_rule": "strictly_prior_date_t_minus_1"
