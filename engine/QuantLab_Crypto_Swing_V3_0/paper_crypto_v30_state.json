@@ -1,9 +1,9 @@
 {
   "version": "V3.0",
   "mode": "live",
-  "generated_utc": "2026-12-31T23:28:22.178901+00:00",
+  "generated_utc": "2027-01-01T07:15:57.534541+00:00",
   "paper_start_date": "2026-01-01",
-  "as_of_date": "2026-12-31",
+  "as_of_date": "2027-01-01",
   "initial_capital_eur": 100.0,
   "fee_profile": "spot_pro",
   "tracked_strategies": [
@@ -15,77 +15,77 @@
   "live_clock_check": {
     "valid": true,
     "decision": "HORLOGE_CONFORME",
-    "reason": "Horloge NTP conforme (ecart max=0.76 s <= 30 s).",
-    "drift_seconds": 0.76,
+    "reason": "Horloge NTP conforme (ecart max=0.67 s <= 30 s).",
+    "drift_seconds": 0.67,
     "probes": [
       {
         "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
         "ok": true,
-        "utc": "2026-12-31T23:28:21.688761+00:00",
+        "utc": "2027-01-01T07:15:56.634826+00:00",
         "code": 200,
-        "rtt": 0.467,
-        "date": "Thu, 31 Dec 2026 23:28:22 GMT",
+        "rtt": 0.875,
+        "date": "Fri, 01 Jan 2027 07:15:57 GMT",
         "age": "0",
-        "skew": 0.078
+        "skew": -0.072
       },
       {
         "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
         "ok": true,
-        "utc": "2026-12-31T23:28:21.690241+00:00",
+        "utc": "2027-01-01T07:15:56.631556+00:00",
         "code": 200,
-        "rtt": 0.147,
-        "date": "Thu, 31 Dec 2026 23:28:21 GMT",
+        "rtt": 0.082,
+        "date": "Fri, 01 Jan 2027 07:15:56 GMT",
         "age": "0",
-        "skew": -0.764
+        "skew": -0.672
       }
     ],
-    "utc_checked": "2026-12-31T23:28:22.156988+00:00"
+    "utc_checked": "2027-01-01T07:15:57.510807+00:00"
   },
   "kraken_crosscheck": {
     "status": "ok",
-    "checked_utc": "2026-12-31T23:28:14.111661+00:00",
+    "checked_utc": "2027-01-01T07:15:47.761218+00:00",
     "url": "https://api.kraken.com/0/public/Ticker?pair=XXBTZEUR,XETHZEUR,SOLEUR",
     "pairs": {
       "BTC-EUR": {
         "kraken_pair": "XXBTZEUR",
-        "bid_eur": 46774.4,
-        "ask_eur": 46787.9,
-        "mid_eur": 46781.15,
-        "last_eur": 46785.2,
-        "spread_eur": 13.5,
-        "spread_bps": 2.89,
-        "half_spread_bps": 1.44,
-        "yf_last_close_eur": 46777.3711,
-        "diff_vs_yf_pct": 0.017
+        "bid_eur": 46842.1,
+        "ask_eur": 46842.2,
+        "mid_eur": 46842.15,
+        "last_eur": 46835.1,
+        "spread_eur": 0.1,
+        "spread_bps": 0.02,
+        "half_spread_bps": 0.01,
+        "yf_last_close_eur": 46864.8906,
+        "diff_vs_yf_pct": -0.064
       },
       "ETH-EUR": {
         "kraken_pair": "XETHZEUR",
-        "bid_eur": 1515.69,
-        "ask_eur": 1515.97,
-        "mid_eur": 1515.83,
-        "last_eur": 1515.47,
-        "spread_eur": 0.28,
-        "spread_bps": 1.85,
-        "half_spread_bps": 0.92,
-        "yf_last_close_eur": 1515.72,
-        "diff_vs_yf_pct": -0.016
+        "bid_eur": 1518.6,
+        "ask_eur": 1519.02,
+        "mid_eur": 1518.81,
+        "last_eur": 1518.63,
+        "spread_eur": 0.42,
+        "spread_bps": 2.77,
+        "half_spread_bps": 1.38,
+        "yf_last_close_eur": 1519.17,
+        "diff_vs_yf_pct": -0.036
       },
       "SOL-EUR": {
         "kraken_pair": "SOLEUR",
-        "bid_eur": 56.65,
-        "ask_eur": 56.66,
-        "mid_eur": 56.655,
-        "last_eur": 56.65,
+        "bid_eur": 57.1,
+        "ask_eur": 57.11,
+        "mid_eur": 57.105,
+        "last_eur": 57.11,
         "spread_eur": 0.01,
-        "spread_bps": 1.77,
+        "spread_bps": 1.75,
         "half_spread_bps": 0.88,
-        "yf_last_close_eur": 56.64,
-        "diff_vs_yf_pct": 0.018
+        "yf_last_close_eur": 57.12,
+        "diff_vs_yf_pct": -0.018
       }
     },
-    "avg_half_spread_bps": 1.08,
+    "avg_half_spread_bps": 0.76,
     "model_half_spread_bps": 5.0,
-    "note": "Demi-spread reel moyen Kraken = 1.08 bps vs hypothese conservatrice moteur = 5,00 bps."
+    "note": "Demi-spread reel moyen Kraken = 0.76 bps vs hypothese conservatrice moteur = 5,00 bps."
   },
   "accounts": {
     "DONCHIAN_DAILY": {
@@ -95,10 +95,10 @@
       "final_equity_eur": 86.59,
       "net_pnl_eur": -13.41,
       "net_return_2026": -0.134075,
-      "cagr": -0.134075,
-      "sharpe": -0.493,
+      "cagr": -0.133735,
+      "sharpe": -0.4923,
       "max_dd": 0.290041,
-      "calmar": -0.4623,
+      "calmar": -0.4611,
       "cash_eur": 86.59,
       "total_fees_eur": 2.08,
       "orders": 48,
@@ -107,7 +107,7 @@
       "profit_factor": 0.5636,
       "expectancy_eur": -0.5586,
       "avg_hold_days": 15.83,
-      "avg_exposure": 0.3462,
+      "avg_exposure": 0.3452,
       "open_positions": [],
       "recent_trades": [
         {
@@ -455,10 +455,10 @@
       "final_equity_eur": 68.9,
       "net_pnl_eur": -31.1,
       "net_return_2026": -0.311046,
-      "cagr": -0.311046,
-      "sharpe": -0.8913,
+      "cagr": -0.310344,
+      "sharpe": -0.8901,
       "max_dd": 0.40406,
-      "calmar": -0.7698,
+      "calmar": -0.7681,
       "cash_eur": 68.9,
       "total_fees_eur": 3.38,
       "orders": 56,
@@ -467,7 +467,7 @@
       "profit_factor": 0.4764,
       "expectancy_eur": -1.1109,
       "avg_hold_days": 13.96,
-      "avg_exposure": 0.5337,
+      "avg_exposure": 0.5323,
       "open_positions": [],
       "recent_trades": [
         {
@@ -826,13 +826,13 @@
       "account_id": "ML_CRYPTO_SWING_WF_100EUR",
       "strategy": "ML_CRYPTO_SWING_WF",
       "initial_capital_eur": 100.0,
-      "final_equity_eur": 89.76,
-      "net_pnl_eur": -10.24,
-      "net_return_2026": -0.102419,
-      "cagr": -0.102419,
-      "sharpe": -0.1951,
+      "final_equity_eur": 90.2,
+      "net_pnl_eur": -9.8,
+      "net_return_2026": -0.098001,
+      "cagr": -0.097747,
+      "sharpe": -0.1789,
       "max_dd": 0.37135,
-      "calmar": -0.2758,
+      "calmar": -0.2632,
       "cash_eur": 44.37,
       "total_fees_eur": 2.92,
       "orders": 45,
@@ -841,7 +841,7 @@
       "profit_factor": 0.7198,
       "expectancy_eur": -0.5057,
       "avg_hold_days": 8.45,
-      "avg_exposure": 0.2605,
+      "avg_exposure": 0.2612,
       "open_positions": [
         {
           "symbol": "ADA-EUR",
@@ -849,13 +849,13 @@
           "qty": 384.12106,
           "entry_date": "2026-12-28",
           "entry_price_eur": 0.115685,
-          "last_close_eur": 0.11816,
-          "value_eur": 45.39,
-          "unrealized_pnl_eur": 0.88,
-          "unrealized_pct": 1.99,
-          "stop_price_eur": 0.104864,
+          "last_close_eur": 0.11931,
+          "value_eur": 45.83,
+          "unrealized_pnl_eur": 1.33,
+          "unrealized_pct": 2.98,
+          "stop_price_eur": 0.105177,
           "stop_kind": "ATR_2.5x",
-          "stop_dist_pct": -11.25
+          "stop_dist_pct": -11.85
         }
       ],
       "recent_trades": [
@@ -1173,13 +1173,13 @@
       "account_id": "BTC_BH_100EUR",
       "strategy": "BTC_BH",
       "initial_capital_eur": 100.0,
-      "final_equity_eur": 62.64,
-      "net_pnl_eur": -37.36,
-      "net_return_2026": -0.373575,
-      "cagr": -0.373575,
-      "sharpe": -0.7134,
+      "final_equity_eur": 62.76,
+      "net_pnl_eur": -37.24,
+      "net_return_2026": -0.372404,
+      "cagr": -0.371605,
+      "sharpe": -0.7086,
       "max_dd": 0.522446,
-      "calmar": -0.7151,
+      "calmar": -0.7113,
       "cash_eur": 0.05,
       "total_fees_eur": 0.15,
       "orders": 1,
@@ -1196,10 +1196,10 @@
           "qty": 0.001338,
           "entry_date": "2026-01-01",
           "entry_price_eur": 74585.90625,
-          "last_close_eur": 46777.371094,
-          "value_eur": 62.59,
-          "unrealized_pnl_eur": -37.36,
-          "unrealized_pct": -37.38,
+          "last_close_eur": 46864.890625,
+          "value_eur": 62.71,
+          "unrealized_pnl_eur": -37.24,
+          "unrealized_pct": -37.26,
           "stop_price_eur": null,
           "stop_kind": "NONE",
           "stop_dist_pct": null
@@ -1574,7 +1574,8 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "series": {
       "DONCHIAN_DAILY": [
@@ -1942,6 +1943,7 @@
         86.63,
         86.59,
         86.59,
+        86.59,
         86.59
       ],
       "WEEKLY_MOMENTUM_TOP2": [
@@ -2306,6 +2308,7 @@
         69.14,
         69.2,
         68.95,
+        68.9,
         68.9,
         68.9,
         68.9,
@@ -2676,7 +2679,8 @@
         88.76,
         88.66,
         90.24,
-        89.76
+        89.8,
+        90.2
       ],
       "BTC_BH": [
         101.09,
@@ -3043,16 +3047,17 @@
         61.44,
         60.53,
         63.11,
-        62.64
+        62.64,
+        62.76
       ]
     }
   },
   "ledger_chain": {
     "ok": true,
-    "entries": 156,
+    "entries": 157,
     "new_entries_written": 1,
-    "head_sha256": "275bc67b040dacc5fd714223de4c1181c5193f038eb817390115e234497ff874",
+    "head_sha256": "1ce775872901b91172694bbf328e683ab14fbca32c8ce7e811370718769c5a9f",
     "path": "PRIVE/paper_crypto_v30_ledger.jsonl"
   },
-  "report_markdown": "# BOT CRYPTO SPOT EUR 100 € — TABLEAU DE BORD QUOTIDIEN (QUANTLAB V3.0)\n\n> **SIMULATION FICTIVE — AUCUN ORDRE RÉEL**\n> Paper trading 100 % gratuit sur données publiques (`yfinance` + API publique Kraken Ticker).\n> Zéro compte exchange, zéro clé API, zéro levier, zéro vente à découvert.\n\n- **Date bougie clôturée UTC :** `2026-12-31` (suivi YTD depuis `2026-01-01`)\n- **Mode d'exécution :** `live` · Profil frais : `Spot Pro (0,15 % / côté)`\n- **Contrôle horloge NTP (`horloge.py`) :** `HORLOGE_CONFORME` — Horloge NTP conforme (ecart max=0.76 s <= 30 s).\n- **Intégrité ledger SHA-256 :** `156 entrées` (`ok=True`, head=`275bc67b040d...`)\n\n## 1. Classement des 4 portefeuilles virtuels 100 € (2026 Live)\n\n| Bot / Témoin | Capital départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Max DD | Trades clos | Win Rate | Frais (€) | Pos. ouvertes |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| **DONCHIAN_DAILY** | 100.00 € | **86.59 €** | -13.41 € | -13.41 % | 29.0 % | 24 | 25.0 % | 2.08 € | 0 |\n| **WEEKLY_MOMENTUM_TOP2** | 100.00 € | **68.90 €** | -31.10 € | -31.10 % | 40.4 % | 28 | 32.1 % | 3.38 € | 0 |\n| **ML_CRYPTO_SWING_WF** | 100.00 € | **89.76 €** | -10.24 € | -10.24 % | 37.1 % | 22 | 45.5 % | 2.92 € | 1 |\n| **BTC_BH** | 100.00 € | **62.64 €** | -37.36 € | -37.36 % | 52.2 % | 0 | 0.0 % | 0.15 € | 1 |\n\n## 2. Positions ouvertes & niveaux de Stop-Loss actifs\n\n- **`DONCHIAN_DAILY`** : 100 % en espèces EUR (`86.59 €`) — en attente de signal.\n- **`WEEKLY_MOMENTUM_TOP2`** : 100 % en espèces EUR (`68.90 €`) — en attente de signal.\n- **`ML_CRYPTO_SWING_WF` → `ADA-EUR`** : qté `384.121060` · entrée `2026-12-28` à `0.1157 €` · clôture `0.1182 €` · valeur **`45.39 €`** (`+0.88 €` / `+2.0 %`) · Stop actif : `0.1049 €` (-11.2 %, `ATR_2.5x`)\n\n## 3. Derniers trades clôturés (bots actifs 2026)\n\n| Bot | Paire | Entrée | Sortie | Jours | Prix entrée | Prix sortie | Raison sortie | Frais € | PnL net € |\n|---|---|---|---|---:|---:|---:|---|---:|---:|\n| `DONCHIAN_DAILY` | `LTC-EUR` | 2026-12-20 | 2026-12-29 | 9 | 41.1519 | 37.3166 | `DONCHIAN_LOW10_EXIT` | 0.085 | **-2.86 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `LTC-EUR` | 2026-12-21 | 2026-12-28 | 7 | 40.5429 | 39.0828 | `WEEKLY_MOM_ROTATION` | 0.103 | **-1.37 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `BTC-EUR` | 2026-10-19 | 2026-10-26 | 7 | 73057.1797 | 71340.7656 | `WEEKLY_MOM_ROTATION` | 0.105 | **-0.94 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `ADA-EUR` | 2026-10-12 | 2026-10-18 | 6 | 0.2249 | 0.1912 | `STOP_TRAIL_15PCT` | 0.111 | **-6.10 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `LTC-EUR` | 2026-09-28 | 2026-10-14 | 16 | 62.6861 | 53.3988 | `STOP_TRAIL_15PCT` | 0.122 | **-6.62 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `ADA-EUR` | 2026-10-05 | 2026-10-08 | 3 | 0.2303 | 0.2050 | `STOP_TRAIL_15PCT` | 0.126 | **-5.03 €** |\n| `DONCHIAN_DAILY` | `BNB-EUR` | 2026-09-21 | 2026-10-08 | 17 | 672.8354 | 661.5326 | `STOP_ATR_2.5x` | 0.089 | **-0.59 €** |\n| `DONCHIAN_DAILY` | `SOL-EUR` | 2026-09-19 | 2026-10-08 | 19 | 98.0092 | 98.2968 | `STOP_ATR_2.5x` | 0.090 | **-0.00 €** |\n| `DONCHIAN_DAILY` | `ETH-EUR` | 2026-08-20 | 2026-10-08 | 49 | 1928.5217 | 2297.7595 | `DONCHIAN_LOW10_EXIT` | 0.079 | **+4.52 €** |\n| `ML_CRYPTO_SWING_WF` | `LTC-EUR` | 2026-10-02 | 2026-10-05 | 3 | 60.5084 | 62.8223 | `ML_WEEKLY_TOP2` | 0.133 | **+1.53 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `BNB-EUR` | 2026-09-21 | 2026-10-05 | 14 | 672.8354 | 706.5428 | `WEEKLY_MOM_ROTATION` | 0.125 | **+1.90 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `SOL-EUR` | 2026-08-31 | 2026-09-28 | 28 | 87.9084 | 107.2743 | `WEEKLY_MOM_ROTATION` | 0.127 | **+8.28 €** |\n\n## 4. Contrôle live des spreads EUR (Kraken Public API)\n\n- Demi-spread reel moyen Kraken = 1.08 bps vs hypothese conservatrice moteur = 5,00 bps. (relevé UTC : `2026-12-31T23:28:14.111661+00:00`)\n  - **`BTC-EUR`** : Bid `46774.4` € / Ask `46787.9` € · Spread = `2.89 bps` (demi-spread `1.44 bps`) · Écart vs clôture yfinance : `+0.02 %`\n  - **`ETH-EUR`** : Bid `1515.69` € / Ask `1515.97` € · Spread = `1.85 bps` (demi-spread `0.92 bps`) · Écart vs clôture yfinance : `-0.02 %`\n  - **`SOL-EUR`** : Bid `56.65` € / Ask `56.66` € · Spread = `1.77 bps` (demi-spread `0.88 bps`) · Écart vs clôture yfinance : `+0.02 %`\n\n---\n*Avertissement : QuantLab V3.0 est un bot de paper trading éducatif et ludique. Aucun ordre réel n'est transmis.*\n"
+  "report_markdown": "# BOT CRYPTO SPOT EUR 100 € — TABLEAU DE BORD QUOTIDIEN (QUANTLAB V3.0)\n\n> **SIMULATION FICTIVE — AUCUN ORDRE RÉEL**\n> Paper trading 100 % gratuit sur données publiques (`yfinance` + API publique Kraken Ticker).\n> Zéro compte exchange, zéro clé API, zéro levier, zéro vente à découvert.\n\n- **Date bougie clôturée UTC :** `2027-01-01` (suivi YTD depuis `2026-01-01`)\n- **Mode d'exécution :** `live` · Profil frais : `Spot Pro (0,15 % / côté)`\n- **Contrôle horloge NTP (`horloge.py`) :** `HORLOGE_CONFORME` — Horloge NTP conforme (ecart max=0.67 s <= 30 s).\n- **Intégrité ledger SHA-256 :** `157 entrées` (`ok=True`, head=`1ce775872901...`)\n\n## 1. Classement des 4 portefeuilles virtuels 100 € (2026 Live)\n\n| Bot / Témoin | Capital départ | Valeur actuelle | PnL net (€) | Perf. 2026 | Max DD | Trades clos | Win Rate | Frais (€) | Pos. ouvertes |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| **DONCHIAN_DAILY** | 100.00 € | **86.59 €** | -13.41 € | -13.41 % | 29.0 % | 24 | 25.0 % | 2.08 € | 0 |\n| **WEEKLY_MOMENTUM_TOP2** | 100.00 € | **68.90 €** | -31.10 € | -31.10 % | 40.4 % | 28 | 32.1 % | 3.38 € | 0 |\n| **ML_CRYPTO_SWING_WF** | 100.00 € | **90.20 €** | -9.80 € | -9.80 % | 37.1 % | 22 | 45.5 % | 2.92 € | 1 |\n| **BTC_BH** | 100.00 € | **62.76 €** | -37.24 € | -37.24 % | 52.2 % | 0 | 0.0 % | 0.15 € | 1 |\n\n## 2. Positions ouvertes & niveaux de Stop-Loss actifs\n\n- **`DONCHIAN_DAILY`** : 100 % en espèces EUR (`86.59 €`) — en attente de signal.\n- **`WEEKLY_MOMENTUM_TOP2`** : 100 % en espèces EUR (`68.90 €`) — en attente de signal.\n- **`ML_CRYPTO_SWING_WF` → `ADA-EUR`** : qté `384.121060` · entrée `2026-12-28` à `0.1157 €` · clôture `0.1193 €` · valeur **`45.83 €`** (`+1.33 €` / `+3.0 %`) · Stop actif : `0.1052 €` (-11.8 %, `ATR_2.5x`)\n\n## 3. Derniers trades clôturés (bots actifs 2026)\n\n| Bot | Paire | Entrée | Sortie | Jours | Prix entrée | Prix sortie | Raison sortie | Frais € | PnL net € |\n|---|---|---|---|---:|---:|---:|---|---:|---:|\n| `DONCHIAN_DAILY` | `LTC-EUR` | 2026-12-20 | 2026-12-29 | 9 | 41.1519 | 37.3166 | `DONCHIAN_LOW10_EXIT` | 0.085 | **-2.86 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `LTC-EUR` | 2026-12-21 | 2026-12-28 | 7 | 40.5429 | 39.0828 | `WEEKLY_MOM_ROTATION` | 0.103 | **-1.37 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `BTC-EUR` | 2026-10-19 | 2026-10-26 | 7 | 73057.1797 | 71340.7656 | `WEEKLY_MOM_ROTATION` | 0.105 | **-0.94 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `ADA-EUR` | 2026-10-12 | 2026-10-18 | 6 | 0.2249 | 0.1912 | `STOP_TRAIL_15PCT` | 0.111 | **-6.10 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `LTC-EUR` | 2026-09-28 | 2026-10-14 | 16 | 62.6861 | 53.3988 | `STOP_TRAIL_15PCT` | 0.122 | **-6.62 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `ADA-EUR` | 2026-10-05 | 2026-10-08 | 3 | 0.2303 | 0.2050 | `STOP_TRAIL_15PCT` | 0.126 | **-5.03 €** |\n| `DONCHIAN_DAILY` | `BNB-EUR` | 2026-09-21 | 2026-10-08 | 17 | 672.8354 | 661.5326 | `STOP_ATR_2.5x` | 0.089 | **-0.59 €** |\n| `DONCHIAN_DAILY` | `SOL-EUR` | 2026-09-19 | 2026-10-08 | 19 | 98.0092 | 98.2968 | `STOP_ATR_2.5x` | 0.090 | **-0.00 €** |\n| `DONCHIAN_DAILY` | `ETH-EUR` | 2026-08-20 | 2026-10-08 | 49 | 1928.5217 | 2297.7595 | `DONCHIAN_LOW10_EXIT` | 0.079 | **+4.52 €** |\n| `ML_CRYPTO_SWING_WF` | `LTC-EUR` | 2026-10-02 | 2026-10-05 | 3 | 60.5084 | 62.8223 | `ML_WEEKLY_TOP2` | 0.133 | **+1.53 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `BNB-EUR` | 2026-09-21 | 2026-10-05 | 14 | 672.8354 | 706.5428 | `WEEKLY_MOM_ROTATION` | 0.125 | **+1.90 €** |\n| `WEEKLY_MOMENTUM_TOP2` | `SOL-EUR` | 2026-08-31 | 2026-09-28 | 28 | 87.9084 | 107.2743 | `WEEKLY_MOM_ROTATION` | 0.127 | **+8.28 €** |\n\n## 4. Contrôle live des spreads EUR (Kraken Public API)\n\n- Demi-spread reel moyen Kraken = 0.76 bps vs hypothese conservatrice moteur = 5,00 bps. (relevé UTC : `2027-01-01T07:15:47.761218+00:00`)\n  - **`BTC-EUR`** : Bid `46842.1` € / Ask `46842.2` € · Spread = `0.02 bps` (demi-spread `0.01 bps`) · Écart vs clôture yfinance : `-0.06 %`\n  - **`ETH-EUR`** : Bid `1518.6` € / Ask `1519.02` € · Spread = `2.77 bps` (demi-spread `1.38 bps`) · Écart vs clôture yfinance : `-0.04 %`\n  - **`SOL-EUR`** : Bid `57.1` € / Ask `57.11` € · Spread = `1.75 bps` (demi-spread `0.88 bps`) · Écart vs clôture yfinance : `-0.02 %`\n\n---\n*Avertissement : QuantLab V3.0 est un bot de paper trading éducatif et ludique. Aucun ordre réel n'est transmis.*\n"
 }
