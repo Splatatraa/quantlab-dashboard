@@ -1,5 +1,5 @@
 {
-  "end_date_exclusive": "2027-01-02",
+  "end_date_exclusive": "2027-01-03",
   "files": {
     "4GLD_DE.csv": {
       "first_date": "2010-01-04",
@@ -19,18 +19,18 @@
     },
     "BTC_EUR.csv": {
       "first_date": "2018-01-01",
-      "last_date": "2027-01-01",
+      "last_date": "2027-01-02",
       "panel": "EU",
       "rows": 3288,
-      "sha256": "1b87bd15a989a55b29ad4096f242ef3474bf692ac31af620c1e7a4f7ef4f3ca8",
+      "sha256": "324dd9c6d22dbb5f6ca43b6b876c9f7b394fb6cfda1d0c8cd27ec869623b77c9",
       "symbol": "BTC-EUR"
     },
     "BTC_USD.csv": {
       "first_date": "2014-09-17",
-      "last_date": "2027-01-01",
+      "last_date": "2027-01-02",
       "panel": "US",
       "rows": 4490,
-      "sha256": "811f2e31585e85c0e07721b36792966353ceaae8949bcc9f9dd3d62a24e657ec",
+      "sha256": "a53d311c3dc4ef925a76b3081e6c430d6dd943413433d221af45bf3f3bc4c6ac",
       "symbol": "BTC-USD"
     },
     "CW8_PA.csv": {
@@ -46,7 +46,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "edf572e1bcb408b5ca5ea8121b548fc71000993406a3525f62d854156c902e7c",
+      "sha256": "7e89729bc35a80dda2f4aba1ebaf18e83fdf0e945158a8cdf10e6af698290f28",
       "symbol": "DBC"
     },
     "EEM.csv": {
@@ -54,7 +54,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "2933f4ba88b06a5894b93b43725768d8d083012a922220bda50e2f65b42f42db",
+      "sha256": "5e30f475ff8d6c64fc5304ccb1df44251c4d8e27005a727d8dca0cd8303870a3",
       "symbol": "EEM"
     },
     "EFA.csv": {
@@ -62,15 +62,15 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "57d736d22431a793ca9feacd950f73a129e0673ce77b89ff301472b12f6e77b6",
+      "sha256": "4c2988a440ad9b871e411869b6d86d0ae2907b3c91849294ad09126583cb28e2",
       "symbol": "EFA"
     },
     "ETH_EUR.csv": {
       "first_date": "2018-01-01",
-      "last_date": "2027-01-01",
+      "last_date": "2027-01-02",
       "panel": "EU",
       "rows": 3288,
-      "sha256": "4d36cac222b03b42444fb730dbcc9125f9f49e9c9250d6a81e9197b57a3705f5",
+      "sha256": "018d32eecc7b388e783c34af7f6077e57dc025fac6950a53159067ebf858cb74",
       "symbol": "ETH-EUR"
     },
     "EXXY_DE.csv": {
@@ -94,7 +94,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "eec69c8697be540af66d942577b5593fabcad7019f66a5c40bfe102bbebe122a",
+      "sha256": "53d27dfaba2d61163b167a80e1a186591468163be777ad4116e7da66dd9cfcf2",
       "symbol": "IEF"
     },
     "JPN_PA.csv": {
@@ -102,7 +102,7 @@
       "last_date": "2026-12-31",
       "panel": "EU",
       "rows": 4347,
-      "sha256": "95a5e850c3a033b8fdc8691408fe9cf9b9e598e6879719e7bb932029256d8599",
+      "sha256": "79672425ab113af4b0fc4b8195a19e3a426aada56ea058e548926850ddcee5b2",
       "symbol": "JPN.PA"
     },
     "MSE_PA.csv": {
@@ -118,7 +118,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5025,
-      "sha256": "5917d81428b1c69b124a2a86a5217d3693e2ad8888160521cd22ea7a84614945",
+      "sha256": "4459d22b5cce799ce9a21e9207c942f6b98c1408fe9c8c7119c6703bf70573d6",
       "symbol": "SHV"
     },
     "SPY.csv": {
@@ -126,7 +126,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "d3b1a8392d046debb2455ac9bc7ced83bdedba08d3f3334f471842ac5cd42c0a",
+      "sha256": "be4ce0369266af4f1d5dfa83da8fbdc83739c4da219bf85d8a91e4a214b7a99a",
       "symbol": "SPY"
     },
     "SXRM_DE.csv": {
@@ -142,7 +142,7 @@
       "last_date": "2026-12-31",
       "panel": "US",
       "rows": 5031,
-      "sha256": "f3316d4f8091aa2f534ce67b5697a743290cfc520df0626c21c84fd861671617",
+      "sha256": "dd52e6ae6fb101676435ea1bc09e547892d50d2a42075c384fe5243c59fe514f",
       "symbol": "TLT"
     },
     "VIX.csv": {
@@ -170,7 +170,7 @@
       "symbol": "XGLE.DE"
     }
   },
-  "generated_utc": "2027-01-01T23:30:25.489919+00:00",
+  "generated_utc": "2027-01-02T06:47:13.920257+00:00",
   "min_eligible_days": 200,
   "version": "V4.0",
   "vix_eu_lag_rule": "strictly_prior_date_t_minus_1"

@@ -1,6 +1,6 @@
 {
   "version": "V2.9",
-  "generated_utc": "2027-01-01T23:30:36.285911+00:00",
+  "generated_utc": "2027-01-02T06:47:24.357217+00:00",
   "plan_v29_sha256": "85106506d9f702b1eb7daeeafe8c14e2f845a1b7d51e5de81c72016a5c7bd52d",
   "common_start": "2010-01-04",
   "latest_date": "2026-12-31",
@@ -21,8 +21,8 @@
       "sha256": "3721a6e16e92b273c283bb5faf89c1a7c8c5e14e9bf143c427c2b86c065e8e8d"
     },
     "yf_CAC_PA.csv": {
-      "bytes": 514937,
-      "sha256": "8a54274db60ed9a6146933c17e081b4b9c6fe036eba0b941a2112d704055a266"
+      "bytes": 514938,
+      "sha256": "418ff0b9145b1a63ee68d8416683f89c110f9e68c99a41bbd91c17be0174b6dd"
     },
     "yf_CW8_PA.csv": {
       "bytes": 501985,
@@ -45,8 +45,8 @@
       "sha256": "efc0a341161d3c4f66cddd16b2cd90774c90e59758fb0eb5e5da4540a51be73f"
     },
     "yf_JPN_PA.csv": {
-      "bytes": 511784,
-      "sha256": "58b3d6300d9068669ddd6c4016d9253e745acc30018178ff751716ddaa5e128a"
+      "bytes": 511821,
+      "sha256": "24a5c5c8406794d024f5b050c6daddcf44a176a7b850eac69449196254253598"
     },
     "yf_MSE_PA.csv": {
       "bytes": 519554,
